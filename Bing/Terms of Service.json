@@ -1,7 +1,7 @@
 {
   "status": "failed",
   "event": {
-    "date": "2026-11-28T02:06:06.634Z",
+    "date": "2026-11-28T14:16:53.711Z",
     "serviceName": "Bing",
     "sourceDocuments": [
       {
@@ -18,7 +18,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "bff0c2be725f385e106810a2a0afc9774d291394"
+        "snapshotId": "ca28020e55b47c9691e1d88cded7d1567c8a164f"
       },
       {
         "id": "en-au-microsoft-copilot-for-individuals-termsofuse",
@@ -31,7 +31,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "a44bba579a240379dd22d263a8d76ba02d05e105"
+        "snapshotId": "6a51feca7afc4c1ffb812408664554e2fb3d3629"
       },
       {
         "id": "",
@@ -44,7 +44,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "5e1aeaf6d5dcc898cd828d31c520f88befaf1191"
+        "snapshotId": "daac728778c2198817f0beef25ca5845ee7bb534"
       },
       {
         "id": "en-au-legal-terms-of-use",
@@ -81,7 +81,7 @@
       }
     ],
     "reasons": [
-      "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://www.microsoft.com/en-au/legal/terms-of-use'"
+      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://www.microsoft.com/en-au/legal/terms-of-use'"
     ]
   }
 }
