@@ -1,7 +1,7 @@
 {
   "status": "failed",
   "event": {
-    "date": "2026-11-29T01:48:08.183Z",
+    "date": "2026-11-29T13:47:18.987Z",
     "serviceName": "Snapchat",
     "sourceDocuments": [
       {
@@ -9,7 +9,7 @@
         "fetch": "https://www.snap.com/terms/snap-conversion",
         "select": ".sdsm-page",
         "mimeType": "text/html",
-        "snapshotId": "0f2664f41d7f64099f880987594447a063b7d1b9"
+        "snapshotId": "920b189bb1c23ea43553da3adc92b19a2409be87"
       },
       {
         "id": "terms-snap-audience-match",
@@ -44,27 +44,25 @@
         "fetch": "https://www.snap.com/terms/local",
         "select": ".sdsm-page",
         "mimeType": "text/html",
-        "snapshotId": "f3876334b73fe9e9ac917e4cf95e289ea510a0a8"
+        "snapshotId": "7c451794126ac4888470e870288b44a792619628"
       },
       {
         "id": "terms-business-services",
         "fetch": "https://www.snap.com/terms/business-services",
         "select": ".sdsm-page",
         "mimeType": "text/html",
-        "snapshotId": "c56127239450ebb3ec4dc01535fe3c50d02b1825"
+        "snapshotId": "128577a6b55c47bd0f8aa9f25f8e3b861c497f0a"
       },
       {
         "id": "terms-payment",
         "fetch": "https://www.snap.com/terms/payment",
         "select": ".sdsm-page",
         "mimeType": "text/html",
-        "snapshotId": "1615d753ad96d7560b20ea1edbdd5579173693d1"
+        "snapshotId": "c130efd0daf56edea823d4b183444b72ca695feb"
       }
     ],
     "reasons": [
-      "[extraction] Extract failed: The provided selector \".sdsm-page\" matches an empty content in the web page at 'https://www.snap.com/terms/cst'",
-      "[extraction] Extract failed: The provided selector \".sdsm-page\" matches an empty content in the web page at 'https://www.snap.com/terms/local'",
-      "[extraction] Extract failed: The provided selector \".sdsm-page\" matches an empty content in the web page at 'https://www.snap.com/terms/payment'"
+      "[extraction] Extract failed: The provided selector \".sdsm-page\" matches an empty content in the web page at 'https://www.snap.com/terms/cst'"
     ]
   }
 }
