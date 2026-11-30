@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-09-30T01:52:45.611Z",
+    "date": "2026-11-30T14:29:05.194Z",
     "serviceName": "Shein",
     "sourceDocuments": [
       {
@@ -12,7 +12,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "1a5d56f96ef7fb0d0350b91ec9181cc32a644855"
+        "snapshotId": "ee077046b36cde6e90c6a84316e10982a8d9a809"
       },
       {
         "id": "Privacy-Security-Policy-a-282",
@@ -20,8 +20,13 @@
         "select": "#j-security-article",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "aa983bdd1b80f3dcce2a0d1c21be3affdae1b801"
+        "snapshotId": "0cfc8bfa887e1fe0d89b9e716b3c9d65d31b8aed"
       }
-    ]
+    ],
+    "transientError": {
+      "reasons": [
+        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://au.shein.com/Consumer-Privacy-Notice-s-101.html'"
+      ]
+    }
   }
 }
