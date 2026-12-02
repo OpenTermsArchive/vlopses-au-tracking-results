@@ -1,7 +1,7 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2026-10-19T01:50:05.599Z",
+    "date": "2026-12-02T13:49:58.171Z",
     "serviceName": "Pornhub",
     "sourceDocuments": [
       {
@@ -12,11 +12,8 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "2fa91f918fe6546c3547dc656e87bcae546edb56"
+        "snapshotId": "e4c5a9f5f6ec342cdcb5b48f5faac7fdcebf088e"
       }
-    ],
-    "reasons": [
-      "[extraction] Extract failed: The provided selector \"[\"#information_accessibility\"]\" has no match in the web page at 'https://www.pornhub.com/information/accessibility'. This could be due to elements being removed before content selection if \"remove\" and \"select\" selectors match the same content."
     ]
   }
 }
