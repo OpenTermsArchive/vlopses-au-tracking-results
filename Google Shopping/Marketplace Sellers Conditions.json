@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-11-20T01:27:28.984Z",
+    "date": "2026-12-03T14:09:18.345Z",
     "serviceName": "Google Shopping",
     "sourceDocuments": [
       {
@@ -16,7 +16,7 @@
           ".ytp-cued-thumbnail-overlay-image"
         ],
         "mimeType": "text/html",
-        "snapshotId": "ea9cb5b51473a366f829b88f84f4633239a7a754"
+        "snapshotId": "0bc04fa92269ff66452e361c557425a6a41a6b52"
       },
       {
         "id": "merchants-answer-12073010",
@@ -30,7 +30,7 @@
           ".ytp-cued-thumbnail-overlay-image"
         ],
         "mimeType": "text/html",
-        "snapshotId": "7d86d4afbca5a66b62e605928b5e6dd7fa2105ac"
+        "snapshotId": "55114bab6734810744a76f6e5d9f6af3aec7edc2"
       },
       {
         "id": "merchants-answer-12078092",
@@ -44,7 +44,7 @@
           ".ytp-cued-thumbnail-overlay-image"
         ],
         "mimeType": "text/html",
-        "snapshotId": "a183401f05645ea46153dbbc961b6bd182074bfe"
+        "snapshotId": "848cd61615a6c6e04444d0520f44de536526e909"
       },
       {
         "id": "merchants-answer-12079605",
@@ -58,7 +58,7 @@
           ".ytp-cued-thumbnail-overlay-image"
         ],
         "mimeType": "text/html",
-        "snapshotId": "a41562bccf87a399a0c0cb7464228f082494f33f"
+        "snapshotId": "83848d712c7e11eb5b156fa5584e7ed60c452708"
       },
       {
         "id": "merchants-answer-12076889",
@@ -72,7 +72,7 @@
           ".ytp-cued-thumbnail-overlay-image"
         ],
         "mimeType": "text/html",
-        "snapshotId": "b0ab76d1233d716b4ad06c687a1241f2686707b0"
+        "snapshotId": "a29db225155fd0c3e0779e20903363594f61b8b8"
       },
       {
         "id": "merchants-answer-12079602",
@@ -86,7 +86,7 @@
           ".ytp-cued-thumbnail-overlay-image"
         ],
         "mimeType": "text/html",
-        "snapshotId": "cde7294254cb26ccc1c9d2c47ea04b49707be046"
+        "snapshotId": "b3dd8bd02a4d5c4e1e3987aa4829bcd6c85078df"
       },
       {
         "id": "merchants-answer-12077694",
@@ -100,7 +100,7 @@
           ".ytp-cued-thumbnail-overlay-image"
         ],
         "mimeType": "text/html",
-        "snapshotId": "9ec68be6cdf051c88cac13d57b9ceff7cabcb52d"
+        "snapshotId": "1089635254c0a7fcaa328a0411edde63281873df"
       },
       {
         "id": "merchants-answer-12076987",
@@ -114,7 +114,7 @@
           ".ytp-cued-thumbnail-overlay-image"
         ],
         "mimeType": "text/html",
-        "snapshotId": "af9d9e00bb3deb89f56febc096780624c0314605"
+        "snapshotId": "2b96bb098c951a49b1759c4a2c442c7f5d8ca003"
       },
       {
         "id": "merchants-answer-12077185",
@@ -128,7 +128,7 @@
           ".ytp-cued-thumbnail-overlay-image"
         ],
         "mimeType": "text/html",
-        "snapshotId": "b674a7da67a86b6806a317629a40b4e16ed654f7"
+        "snapshotId": "35e152c59fe9a7c61fb43525cf905d89eedbef89"
       },
       {
         "id": "merchants-answer-12079606",
@@ -142,7 +142,7 @@
           ".ytp-cued-thumbnail-overlay-image"
         ],
         "mimeType": "text/html",
-        "snapshotId": "d946d77855a0b21b1c0cfc2b1bb66241ceb482ec"
+        "snapshotId": "e8119e08bd9d474a86ea8479f0fcd60cb6c89d64"
       },
       {
         "id": "merchants-answer-12077589",
@@ -156,7 +156,7 @@
           ".ytp-cued-thumbnail-overlay-image"
         ],
         "mimeType": "text/html",
-        "snapshotId": "a01723ae071feca3524398ceec531adaf09f4803"
+        "snapshotId": "b7345527c675f516d0633958ac994e1db6168a9b"
       },
       {
         "id": "merchants-answer-12078091",
@@ -170,7 +170,7 @@
           ".ytp-cued-thumbnail-overlay-image"
         ],
         "mimeType": "text/html",
-        "snapshotId": "ffabaaffd7f80397680baa5a53a8fb077a1456f3"
+        "snapshotId": "5eade5d888b21e6ca2a1908bd9e0b4bb9b08aa65"
       },
       {
         "id": "merchants-answer-12078695",
@@ -184,7 +184,7 @@
           ".ytp-cued-thumbnail-overlay-image"
         ],
         "mimeType": "text/html",
-        "snapshotId": "c4898bb232017a25d91b0d5b14ef02c256735f52"
+        "snapshotId": "e73dfd9afe5985f59e75c9d868b1e3cf8b70ba00"
       },
       {
         "id": "merchants-answer-12079603",
@@ -198,7 +198,7 @@
           ".ytp-cued-thumbnail-overlay-image"
         ],
         "mimeType": "text/html",
-        "snapshotId": "117320b556b5448f49b25976548cf86d1e29fa7f"
+        "snapshotId": "345788a656c48bd8324bf10645ad2f6d5fc316e2"
       },
       {
         "id": "merchants-answer-12079201",
@@ -212,7 +212,7 @@
           ".ytp-cued-thumbnail-overlay-image"
         ],
         "mimeType": "text/html",
-        "snapshotId": "e90ec4281ef1613c9acd5df939a725c2753173d1"
+        "snapshotId": "724043efbecd32f6536271e999183f717e268896"
       },
       {
         "id": "merchants-answer-13389785",
@@ -226,7 +226,7 @@
           ".ytp-cued-thumbnail-overlay-image"
         ],
         "mimeType": "text/html",
-        "snapshotId": "2a18191084e2cc069e62d32afe67200f6ab769d8"
+        "snapshotId": "fd9e382bf0826a9df2ee26db4172239ee961b094"
       },
       {
         "id": "merchants-answer-2877565",
@@ -240,7 +240,7 @@
           ".ytp-cued-thumbnail-overlay-image"
         ],
         "mimeType": "text/html",
-        "snapshotId": "359d285ccc7ca321d76fb71781d79cd426d25e0b"
+        "snapshotId": "aa6e9a7d8e66424aad0607d4d61de284f7761ef8"
       },
       {
         "id": "merchants-answer-3271956",
@@ -254,7 +254,7 @@
           ".ytp-cued-thumbnail-overlay-image"
         ],
         "mimeType": "text/html",
-        "snapshotId": "5d7551a7f496089d5e9a99cd82a772cfb3550d83"
+        "snapshotId": "62b2977f447d350301c556bdf172534dedb283c2"
       },
       {
         "id": "merchants-answer-7125796",
@@ -268,7 +268,7 @@
           ".ytp-cued-thumbnail-overlay-image"
         ],
         "mimeType": "text/html",
-        "snapshotId": "67a0279dc7a9798661ef5b38b1fb755c9cc6ec64"
+        "snapshotId": "2980ac3ce9cd540bd044fb1678febf4bf049cecd"
       },
       {
         "id": "shopping-customerreviews-static-tos-au-1_01_tos",
@@ -294,7 +294,7 @@
           ".ytp-cued-thumbnail-overlay-image"
         ],
         "mimeType": "text/html",
-        "snapshotId": "9028d32298ef72fae83a6688603cd7c92ac5b0f0"
+        "snapshotId": "d2690214b03b5f6c0ce029a8ff5b2d354d3665c9"
       },
       {
         "id": "merchants-answer-7126006",
@@ -308,7 +308,7 @@
           ".ytp-cued-thumbnail-overlay-image"
         ],
         "mimeType": "text/html",
-        "snapshotId": "52fad9477cfe88195e4b0ba39ec263b3dd8277a5"
+        "snapshotId": "1984179211752b8d3d58e3a0ffe4da0f961f5419"
       },
       {
         "id": "merchants-answer-7126007",
@@ -322,7 +322,7 @@
           ".ytp-cued-thumbnail-overlay-image"
         ],
         "mimeType": "text/html",
-        "snapshotId": "831714c36a882588a0de773c14fbf4f29faca103"
+        "snapshotId": "4ea74df97bd584f6f08e2f1ce57fdad694db8c28"
       },
       {
         "id": "merchants-answer-7125798",
@@ -336,7 +336,7 @@
           ".ytp-cued-thumbnail-overlay-image"
         ],
         "mimeType": "text/html",
-        "snapshotId": "3610383590975dba40d0edd12e0139843add6d90"
+        "snapshotId": "0e07120b45120e3a867f9d74dc33a16c726b6ec1"
       },
       {
         "id": "merchants-answer-6098512",
@@ -350,7 +350,7 @@
           ".ytp-cued-thumbnail-overlay-image"
         ],
         "mimeType": "text/html",
-        "snapshotId": "1ec00aa7324a9317801341b208645925a4806c73"
+        "snapshotId": "6ee4952f749e0b011ad057e3ddb0580c79bc43ac"
       },
       {
         "id": "merchants-answer-11544533",
@@ -364,7 +364,7 @@
           ".ytp-cued-thumbnail-overlay-image"
         ],
         "mimeType": "text/html",
-        "snapshotId": "6fcf2faaed99e03bdf0163b6c3ad72b59adb64a2"
+        "snapshotId": "edcacf7fcac794f1056cf70d50c0264eb167e9b3"
       },
       {
         "id": "merchants-answer-13425252",
@@ -378,7 +378,7 @@
           ".ytp-cued-thumbnail-overlay-image"
         ],
         "mimeType": "text/html",
-        "snapshotId": "30b269c153af13a9999795bc07bd4882d4b58c3c"
+        "snapshotId": "f5b0397e6b626968192032cf4b1a702a2c58d570"
       },
       {
         "id": "merchants-answer-143465",
@@ -392,7 +392,7 @@
           ".ytp-cued-thumbnail-overlay-image"
         ],
         "mimeType": "text/html",
-        "snapshotId": "b74f956ae71762be258f93953f611342779a5435"
+        "snapshotId": "cef7f248247c9d8b35525649486465a4d3865b3d"
       },
       {
         "id": "adspolicy-answer-7187501",
@@ -406,7 +406,7 @@
           ".ytp-cued-thumbnail-overlay-image"
         ],
         "mimeType": "text/html",
-        "snapshotId": "76fa6228625f445f9bdd9dc1b5353dcbba4f42a2"
+        "snapshotId": "5d2514da281e376893f8eb8e716f83a3012a3133"
       },
       {
         "id": "adspolicy-answer-143465",
@@ -420,7 +420,7 @@
           ".ytp-cued-thumbnail-overlay-image"
         ],
         "mimeType": "text/html",
-        "snapshotId": "b09982db33477efe4e0394562273abcd96e4bbc8"
+        "snapshotId": "11b53a635dc8fe95ce3bd5a1ca3871a08c2292b0"
       },
       {
         "id": "adspolicy-answer-9841640",
@@ -434,7 +434,7 @@
           ".ytp-cued-thumbnail-overlay-image"
         ],
         "mimeType": "text/html",
-        "snapshotId": "6c09501d10bf110f234fbef0bd96e1a4d3ff6997"
+        "snapshotId": "f0e1e2fca527ff7ade0f56695e3fb7e430bf5a47"
       },
       {
         "id": "adspolicy-answer-10922738",
@@ -448,7 +448,7 @@
           ".ytp-cued-thumbnail-overlay-image"
         ],
         "mimeType": "text/html",
-        "snapshotId": "ceef56b22fa57e4267bd8361889dba15b9590dc7"
+        "snapshotId": "18a0e2f05cc902080a3bddf7c66b87be8e3d512d"
       },
       {
         "id": "adspolicy-answer-6299717",
@@ -462,7 +462,7 @@
           ".ytp-cued-thumbnail-overlay-image"
         ],
         "mimeType": "text/html",
-        "snapshotId": "f079f2b6f798c0507dd48417e4ca193155aeeb2e"
+        "snapshotId": "7d47064f87515f0e4e840f09fb8d0b003ae97ce3"
       },
       {
         "id": "google-ads-answer-9127662",
@@ -476,7 +476,7 @@
           ".ytp-cued-thumbnail-overlay-image"
         ],
         "mimeType": "text/html",
-        "snapshotId": "266e7072f8599db14e11e2c5f192301d9e2171f5"
+        "snapshotId": "32ef5344db0fcfb45ad26de06e514c4262512b2d"
       },
       {
         "id": "adspolicy-answer-6023676",
@@ -490,8 +490,13 @@
           ".ytp-cued-thumbnail-overlay-image"
         ],
         "mimeType": "text/html",
-        "snapshotId": "bde5d2fbd9cf7bb82f2c5a37403df7eb423f7ea2"
+        "snapshotId": "81525da9d115db69beee9e535a778fba359dd569"
       }
-    ]
+    ],
+    "transientError": {
+      "reasons": [
+        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://support.google.com/google-ads/answer/9127662'"
+      ]
+    }
   }
 }
