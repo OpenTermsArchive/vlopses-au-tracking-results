@@ -1,19 +1,16 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2026-12-02T02:07:10.171Z",
+    "date": "2026-12-03T14:05:23.532Z",
     "serviceName": "YouTube",
     "sourceDocuments": [
       {
         "id": "t-terms_dataprocessing",
         "fetch": "https://www.youtube.com/t/terms_dataprocessing",
         "select": "#main-content",
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "805bed485dc5f6ff99bd02e86a830b4d47a62d11"
       }
-    ],
-    "reasons": [
-      "[fetch] Fetch failed: Network system error HPE_HEADER_OVERFLOW occurred when trying to fetch 'https://www.youtube.com/t/terms_dataprocessing'"
     ]
   }
 }
