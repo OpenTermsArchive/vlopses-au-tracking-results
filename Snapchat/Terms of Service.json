@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-05T02:07:45.707Z",
+    "date": "2026-12-05T13:50:17.963Z",
     "serviceName": "Snapchat",
     "sourceDocuments": [
       {
@@ -14,7 +14,7 @@
           ".footer"
         ],
         "mimeType": "text/html",
-        "snapshotId": "1572fb1618544eb1a6fced68d36d27a470f573f2"
+        "snapshotId": "e0e2b9e8f72711dcc69880ba4eb58e8127234726"
       },
       {
         "id": "terms-paid-features",
@@ -36,7 +36,7 @@
           ".footer"
         ],
         "mimeType": "text/html",
-        "snapshotId": "806ffb17237d81bbb1b8699dbdcfde93b9e5c3b7"
+        "snapshotId": "54dd175216659689004de014576f94479e2c891b"
       },
       {
         "id": "policies-pcd",
@@ -47,7 +47,7 @@
           ".footer"
         ],
         "mimeType": "text/html",
-        "snapshotId": "96cc4c32c574b66e85c98d56ee6efbd49de087f8"
+        "snapshotId": "226a8930ade6a916719fef516ec9373b6a099876"
       },
       {
         "id": "terms-create-geofilter",
@@ -69,15 +69,8 @@
           ".footer"
         ],
         "mimeType": "text/html",
-        "snapshotId": "6a82acd24a727a14940881fe81dbd21f5b67e858"
+        "snapshotId": "d932347c6eec6347dd528b8f66654de70ee7d1b1"
       }
-    ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://www.snap.com/terms/paid-features'",
-        "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://www.snap.com/terms/my-selfie'",
-        "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://www.snap.com/policies/pcd'"
-      ]
-    }
+    ]
   }
 }
