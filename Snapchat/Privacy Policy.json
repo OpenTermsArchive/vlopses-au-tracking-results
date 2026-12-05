@@ -1,7 +1,7 @@
 {
-  "status": "ok",
+  "status": "failed",
   "event": {
-    "date": "2026-11-28T13:45:28.056Z",
+    "date": "2026-12-05T13:50:28.950Z",
     "serviceName": "Snapchat",
     "sourceDocuments": [
       {
@@ -14,7 +14,7 @@
           "footer"
         ],
         "mimeType": "text/html",
-        "snapshotId": "51f9a0e96bee8a6b2c8562294a2a1e7078e7caf4"
+        "snapshotId": "d28245250f1f47a26cb73a6375da3ee7a76ffbf6"
       },
       {
         "id": "privacy-privacy-policy-australia-privacy-notice",
@@ -26,7 +26,7 @@
           "footer"
         ],
         "mimeType": "text/html",
-        "snapshotId": "9fffcd6c02ce9711adb7a472abed0497ee069930"
+        "snapshotId": "b50b5db27d9347d772130c23037639654b6ec59f"
       },
       {
         "id": "privacy-privacy-policy-chd-privacy-policy",
@@ -38,7 +38,7 @@
           "footer"
         ],
         "mimeType": "text/html",
-        "snapshotId": "af7b8ce44d45972c86a8d590414c1e980de6002a"
+        "snapshotId": "accc0617350e1c8a10578cf47c4dff3e7973cd7f"
       },
       {
         "id": "privacy-ads-privacy",
@@ -51,7 +51,7 @@
           "img"
         ],
         "mimeType": "text/html",
-        "snapshotId": "8264ef1b8fa8941c70a12d9271d5a8fbfcc936b9"
+        "snapshotId": "c0ac37ad7bd83d6ceb52fb2c9b69bf79169f12c3"
       },
       {
         "id": "privacy-privacy-by-product",
@@ -64,7 +64,7 @@
           "img"
         ],
         "mimeType": "text/html",
-        "snapshotId": "18148a4bd38b3b6c5faacd4b1a7b9111b21d66ad"
+        "snapshotId": "202de13ceb84ae35bd5d369f78aea22605f827f7"
       },
       {
         "id": "privacy-your-information",
@@ -77,22 +77,25 @@
           "img"
         ],
         "mimeType": "text/html",
-        "snapshotId": "302b426bbcdf14d651058ea06ae83c8273c9eacb"
+        "snapshotId": "ed109af8d8d6da50f58b2176899d8210e5d88d21"
       },
       {
         "id": "terms-personal-data",
         "fetch": "https://www.snap.com/terms/personal-data",
         "select": ".sdsm-page",
         "mimeType": "text/html",
-        "snapshotId": "7477e301fb0e4c0da2e903a593d423db237e761d"
+        "snapshotId": "042b6bbada6a0a64cfa3d6588ac79b5ff95396a9"
       },
       {
         "id": "terms-standard-contractual-clauses",
         "fetch": "https://www.snap.com/terms/standard-contractual-clauses",
         "select": ".sdsm-page",
         "mimeType": "text/html",
-        "snapshotId": "159cb79473b6f3b1ca0f117d25901757832b7e8b"
+        "snapshotId": "c018e4c4b24102eefd902de28dcf42068d37986c"
       }
+    ],
+    "reasons": [
+      "[extraction] Extract failed: The provided selector \"main\" matches an empty content in the web page at 'https://values.snap.com/privacy/privacy-policy/chd-privacy-policy'"
     ]
   }
 }
