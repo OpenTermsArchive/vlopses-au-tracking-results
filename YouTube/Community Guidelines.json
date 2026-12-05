@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-04T14:09:13.204Z",
+    "date": "2026-12-05T02:05:36.126Z",
     "serviceName": "YouTube",
     "sourceDocuments": [
       {
@@ -15,7 +15,7 @@
           ".mobile-only"
         ],
         "mimeType": "text/html",
-        "snapshotId": "7a72406b58d2b8e08a2c9ea03a0d79950859655c"
+        "snapshotId": "d314c51f9e3d83ba2c5eecb20bdba3522adbc085"
       },
       {
         "id": "youtube-answer-185111",
@@ -28,7 +28,7 @@
           "img"
         ],
         "mimeType": "text/html",
-        "snapshotId": "6fbccdc6536f4ed38ff51719209a3eb96b541e67"
+        "snapshotId": "a6ccebc6075b221ce4aa0f2d66213949839672fb"
       },
       {
         "id": "youtube-answer-9288567",
@@ -41,7 +41,7 @@
           "img"
         ],
         "mimeType": "text/html",
-        "snapshotId": "5c42d90d79e3bec9bc54b6ec15465befb415c2de"
+        "snapshotId": "196d3eab52d0a0df2821fdd4a0aa43edc4c5a806"
       },
       {
         "id": "youtube-answer-2801973",
@@ -54,7 +54,7 @@
           "img"
         ],
         "mimeType": "text/html",
-        "snapshotId": "c74252990afd01d21a47c58e4a7a81d2a4e3532d"
+        "snapshotId": "c5f201bdebb940b9d4c5e0fd8840259a5aa8a316"
       },
       {
         "id": "youtube-answer-2801947",
@@ -67,7 +67,7 @@
           "img"
         ],
         "mimeType": "text/html",
-        "snapshotId": "6b71b4ccda2e004f52d08a70a95143923ae91e21"
+        "snapshotId": "a3a506884d4daf93507e2d306b8d2874e3cf9d1a"
       },
       {
         "id": "youtube-answer-9054257",
@@ -80,7 +80,7 @@
           "img"
         ],
         "mimeType": "text/html",
-        "snapshotId": "f4af7ccc6a4cc93d78c159620d230e4dc825e4dc"
+        "snapshotId": "7038e6b3ca4426981c51e6d8668d8a0f0a9922c4"
       },
       {
         "id": "youtube-answer-3399767",
@@ -93,7 +93,7 @@
           "img"
         ],
         "mimeType": "text/html",
-        "snapshotId": "25c397f41cf6fcafdc693c44d18e7e6f188f62d4"
+        "snapshotId": "a212ddd261df14b122bf056003cea32ddf784800"
       },
       {
         "id": "youtube-answer-9713446",
@@ -106,7 +106,7 @@
           "img"
         ],
         "mimeType": "text/html",
-        "snapshotId": "6807d5821fac9e384692615bf2f80214a8a589e8"
+        "snapshotId": "f4a67e4491ab2f704cbc586ba5a949dffda8c0d9"
       },
       {
         "id": "youtube-answer-2801981",
@@ -119,7 +119,7 @@
           "img"
         ],
         "mimeType": "text/html",
-        "snapshotId": "74e6ca1ecd72492a344736aafea8b3c799494508"
+        "snapshotId": "1235f2e197aeabe686a71622c02a4c7e2dc0ca70"
       },
       {
         "id": "youtube-answer-2802002",
@@ -132,7 +132,7 @@
           "img"
         ],
         "mimeType": "text/html",
-        "snapshotId": "430928b6f2c070a644d5003ac4ebf23520cac82a"
+        "snapshotId": "4e3893cc5785b339d08c34a1b3685bf26f8bfc28"
       },
       {
         "id": "youtube-answer-9229980",
@@ -145,7 +145,7 @@
           "img"
         ],
         "mimeType": "text/html",
-        "snapshotId": "3894584ddd127040ff107ea716d7f2b54ea6ddf8"
+        "snapshotId": "78e725b29ef4fda26a5766eaf0024c15ad70bd64"
       },
       {
         "id": "youtube-answer-2801999",
@@ -158,7 +158,7 @@
           "img"
         ],
         "mimeType": "text/html",
-        "snapshotId": "308fdc4c1f5771798c6e406d1651de2583851fa4"
+        "snapshotId": "3cccc0cd13c4b0f5d43e95cfeb53ef93612537a2"
       },
       {
         "id": "youtube-answer-2802245",
@@ -171,7 +171,7 @@
           "img"
         ],
         "mimeType": "text/html",
-        "snapshotId": "58c40a5017fbd52be47e904df7436aec7043887c"
+        "snapshotId": "3f603a876bcb5ad745ed0bd16a9e81aaa7b1fb5b"
       },
       {
         "id": "youtube-answer-10072685",
@@ -184,7 +184,7 @@
           "img"
         ],
         "mimeType": "text/html",
-        "snapshotId": "f799d4382f030793b81dbac15c476673cc83f778"
+        "snapshotId": "cf1eb41cba627561e56bdb6ce0822ac4e2f5964e"
       },
       {
         "id": "youtube-answer-2801964",
@@ -197,7 +197,7 @@
           "img"
         ],
         "mimeType": "text/html",
-        "snapshotId": "dcaf8b1d6767d37d25fb12ca8c4c56d082138102"
+        "snapshotId": "c3679cb6f87c7e1ae1ce72d4b7588ebb2e9f4bb0"
       },
       {
         "id": "youtube-answer-2802008",
@@ -210,7 +210,7 @@
           "img"
         ],
         "mimeType": "text/html",
-        "snapshotId": "6ad107ab777d5d799549640d8aca625c82722d13"
+        "snapshotId": "6484aa5ee5f56a8b35a994dfee1cb5b677447375"
       },
       {
         "id": "youtube-answer-9229472",
@@ -223,7 +223,7 @@
           "img"
         ],
         "mimeType": "text/html",
-        "snapshotId": "75efdb840ba533532f817e61fb96e7496490c7e9"
+        "snapshotId": "2a981aa25c6ee629fd00254227aec3622b5ac56c"
       },
       {
         "id": "youtube-answer-2801939",
@@ -236,7 +236,7 @@
           "img"
         ],
         "mimeType": "text/html",
-        "snapshotId": "d5bfc22c538c2f865bae1ed273475039fceb6f39"
+        "snapshotId": "365cbd51193dfa4565d4335c24032216ab3a418d"
       },
       {
         "id": "youtube-answer-2802268",
@@ -249,7 +249,7 @@
           "img"
         ],
         "mimeType": "text/html",
-        "snapshotId": "e90442e9f3e3f4397d7a640f6200c917a4cf904d"
+        "snapshotId": "6903512223f63910bd0155fd5e0736cbd1d0398f"
       },
       {
         "id": "youtube-answer-9229611",
@@ -262,7 +262,7 @@
           "img"
         ],
         "mimeType": "text/html",
-        "snapshotId": "addc36262e09d89098e5db50b61b52846a070fd7"
+        "snapshotId": "0156ea96f910f7271a4911f17023f77ffe6ae1cd"
       },
       {
         "id": "youtube-answer-7667605",
@@ -275,7 +275,7 @@
           "img"
         ],
         "mimeType": "text/html",
-        "snapshotId": "2a1fe2165bf833f80f19d89d67b0947b49e98371"
+        "snapshotId": "7292137b8bcbafffe5946d1614f6dbb542ce421a"
       },
       {
         "id": "youtube-answer-10834785",
@@ -288,7 +288,7 @@
           "img"
         ],
         "mimeType": "text/html",
-        "snapshotId": "01e102ec0f564751f00dfdcd43df3c6c5149a686"
+        "snapshotId": "ee0bd4778c55faeb547b2a42d9f8d451a9c88002"
       },
       {
         "id": "youtube-answer-10835034",
@@ -301,7 +301,7 @@
           "img"
         ],
         "mimeType": "text/html",
-        "snapshotId": "9228ef3f328d10040767604d63eebb4b79d7f081"
+        "snapshotId": "28e1b22a311286ea275eb9b8c45a3af574c84cd6"
       },
       {
         "id": "youtube-answer-13813322",
@@ -314,7 +314,7 @@
           "img"
         ],
         "mimeType": "text/html",
-        "snapshotId": "15622a31ec5af0603e8bf4397b7882265c8a4b21"
+        "snapshotId": "7bf9b45dba412ef3504a6832644254b3b3d25722"
       },
       {
         "id": "youtube-answer-6345162",
@@ -327,13 +327,8 @@
           "img"
         ],
         "mimeType": "text/html",
-        "snapshotId": "afcc4fe19e208798535435e40cac469adfa490fd"
+        "snapshotId": "ddcca479ca444e890d00226ec502dc022a46d024"
       }
-    ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://support.google.com/youtube/answer/2801999'"
-      ]
-    }
+    ]
   }
 }
