@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-05T13:50:17.963Z",
+    "date": "2026-12-06T02:07:04.551Z",
     "serviceName": "Snapchat",
     "sourceDocuments": [
       {
@@ -14,7 +14,7 @@
           ".footer"
         ],
         "mimeType": "text/html",
-        "snapshotId": "e0e2b9e8f72711dcc69880ba4eb58e8127234726"
+        "snapshotId": "6e428a2ed46d7589060f515b6575a7fb3e157e50"
       },
       {
         "id": "terms-paid-features",
@@ -25,7 +25,7 @@
           ".footer"
         ],
         "mimeType": "text/html",
-        "snapshotId": "3e0197eb4939c1bd8997b5e585c29f019e94280c"
+        "snapshotId": "a6a93331a8a26e998d27260b583b8e24c8fc1741"
       },
       {
         "id": "terms-my-selfie",
@@ -47,7 +47,7 @@
           ".footer"
         ],
         "mimeType": "text/html",
-        "snapshotId": "226a8930ade6a916719fef516ec9373b6a099876"
+        "snapshotId": "96f112abcb362231a8ef8149de0c50defaf7ced5"
       },
       {
         "id": "terms-create-geofilter",
@@ -58,7 +58,7 @@
           ".footer"
         ],
         "mimeType": "text/html",
-        "snapshotId": "3643d849f75901ee1b0ee9a1c495d6a645439193"
+        "snapshotId": "9a2a0d9ccc691f1faed858cb11b1dc8879d7c16d"
       },
       {
         "id": "terms-lens-studio-terms",
@@ -69,8 +69,17 @@
           ".footer"
         ],
         "mimeType": "text/html",
-        "snapshotId": "d932347c6eec6347dd528b8f66654de70ee7d1b1"
+        "snapshotId": "06df41d427eff5bda1d4597369e3ea264b50f0bf"
       }
-    ]
+    ],
+    "transientError": {
+      "reasons": [
+        "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://www.snap.com/terms'",
+        "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://www.snap.com/terms/my-selfie'",
+        "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://www.snap.com/policies/pcd'",
+        "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://www.snap.com/terms/create-geofilter'",
+        "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://www.snap.com/terms/lens-studio-terms'"
+      ]
+    }
   }
 }
