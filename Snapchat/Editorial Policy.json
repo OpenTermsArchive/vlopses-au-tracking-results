@@ -1,7 +1,7 @@
 {
-  "status": "ok",
+  "status": "failed",
   "event": {
-    "date": "2026-09-30T01:55:19.063Z",
+    "date": "2026-12-06T02:07:11.007Z",
     "serviceName": "Snapchat",
     "sourceDocuments": [
       {
@@ -12,9 +12,12 @@
           "header",
           "footer"
         ],
-        "mimeType": "text/html",
-        "snapshotId": "60660524224b22f8e49ee3c0c7eb7e0a6702f661"
+        "mimeType": null,
+        "snapshotId": null
       }
+    ],
+    "reasons": [
+      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://www.snap.com/content-recommendation-guidelines'"
     ]
   }
 }
