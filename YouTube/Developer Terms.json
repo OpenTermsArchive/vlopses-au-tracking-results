@@ -1,7 +1,7 @@
 {
-  "status": "ok",
+  "status": "failed",
   "event": {
-    "date": "2026-09-30T02:16:07.422Z",
+    "date": "2026-12-06T14:11:16.284Z",
     "serviceName": "YouTube",
     "sourceDocuments": [
       {
@@ -13,8 +13,8 @@
           ".devsite-actions",
           "devsite-thumb-rating"
         ],
-        "mimeType": "text/html",
-        "snapshotId": "fb10592fc002e226e8cb4d66462880baa5918633"
+        "mimeType": null,
+        "snapshotId": null
       },
       {
         "id": "youtube-terms-developer-policies",
@@ -25,8 +25,8 @@
           ".devsite-actions",
           "devsite-thumb-rating"
         ],
-        "mimeType": "text/html",
-        "snapshotId": "de3388ecae82224de9d16d6222b6a2754c9b3e17"
+        "mimeType": null,
+        "snapshotId": null
       },
       {
         "id": "youtube-terms-required-minimum-functionality",
@@ -37,8 +37,8 @@
           ".devsite-actions",
           "devsite-thumb-rating"
         ],
-        "mimeType": "text/html",
-        "snapshotId": "29ea49b1e6f53363d03cba8f0b51aeac709968ba"
+        "mimeType": null,
+        "snapshotId": null
       },
       {
         "id": "youtube-terms-subject-api-services",
@@ -49,8 +49,8 @@
           ".devsite-actions",
           "devsite-thumb-rating"
         ],
-        "mimeType": "text/html",
-        "snapshotId": "a1843ef9aca660da5ba1c31a33053c3143344476"
+        "mimeType": null,
+        "snapshotId": null
       },
       {
         "id": "youtube-terms-revision-history",
@@ -61,9 +61,16 @@
           ".devsite-actions",
           "devsite-thumb-rating"
         ],
-        "mimeType": "text/html",
-        "snapshotId": "8779171d2424d6c1675cc3b3d66c7407533259e5"
+        "mimeType": null,
+        "snapshotId": null
       }
+    ],
+    "reasons": [
+      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'http://developers.google.com/youtube/terms/api-services-terms-of-service'",
+      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://developers.google.com/youtube/terms/developer-policies'",
+      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://developers.google.com/youtube/terms/required-minimum-functionality'",
+      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://developers.google.com/youtube/terms/subject-api-services'",
+      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://developers.google.com/youtube/terms/revision-history'"
     ]
   }
 }
