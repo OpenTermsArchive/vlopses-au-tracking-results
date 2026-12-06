@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-11-25T13:55:08.191Z",
+    "date": "2026-12-06T02:10:42.193Z",
     "serviceName": "TikTok",
     "sourceDocuments": [
       {
@@ -16,7 +16,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "9f852054439a080f8e6bd5bc3ba48c6040743ab4"
+        "snapshotId": "ded07d285da6ce1d8b43f9bcc44fe13eee091329"
       },
       {
         "id": "community-guidelines-en-community-principles",
@@ -30,7 +30,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "e70c8b6a5c0d5e55cf6c0ed329902eee62165b07"
+        "snapshotId": "4b5039cc2ff9e29aa37396a51d1fbc059b54e520"
       },
       {
         "id": "safety-en-policies-and-engagement-youth-safety",
@@ -44,7 +44,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "7d9cb5b0fe1792c05db1b84134f56cafc914037d"
+        "snapshotId": "85d5198fd2535a0785eebc75fce2780a3901d9d9"
       },
       {
         "id": "community-guidelines-en-safety-civility",
@@ -58,7 +58,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "9bbe20e2f68e3d3a12948502a116e518d4f38350"
+        "snapshotId": "7eba7d0b08bf9305e2524b125db48744a060f15f"
       },
       {
         "id": "community-guidelines-en-mental-behavioral-health",
@@ -72,7 +72,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "e49db7efe770b2f1f4ae4f3c3e3b852146e161c0"
+        "snapshotId": "11316f387eb8dd7e34ee481e0de585d50b506e6d"
       },
       {
         "id": "community-guidelines-en-sensitive-mature-themes",
@@ -86,7 +86,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "7d4967bcb9043dcb12314090be3fb2cded8322f7"
+        "snapshotId": "ba3817d2c604fb28a7766ddb2fc2ecce214ab327"
       },
       {
         "id": "community-guidelines-en-integrity-authenticity",
@@ -100,7 +100,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "d00b63435b55cc497e123cf2775e9be520cc26dd"
+        "snapshotId": "0801f6cfb96d42e6a5dd8a4a717e845e25a01d2e"
       },
       {
         "id": "community-guidelines-en-regulated-commercial-activities",
@@ -114,7 +114,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "6a454559bb7bcd49c67cacfa5df5697a0b155734"
+        "snapshotId": "94c8fee2c8d8aa7c69554e7b2b3d3d89627af627"
       },
       {
         "id": "community-guidelines-en-privacy-security",
@@ -128,7 +128,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "f5e8cb3799b0087cec59a0a8083cbd8c412cb00d"
+        "snapshotId": "3b613f907400109e5a19de4e0a687e8aca6d23d2"
       },
       {
         "id": "safety-en-policies-and-engagement-fyf-standards",
@@ -142,7 +142,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "a3e850a97083a75ba513ed40e0737e86174a2afb"
+        "snapshotId": "ca0062f5cb949ea54f2aa68b4dc93c7e62a55413"
       },
       {
         "id": "community-guidelines-en-accounts-features",
@@ -156,7 +156,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "f82c05132d1ef2cb4a91501e1862da7c16d39610"
+        "snapshotId": "8881c0f3a5fd5da621317bc19e64977cf9b93f4e"
       },
       {
         "id": "community-guidelines-en-enforcement",
@@ -170,8 +170,13 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "4156234d4d221f5ff891e89f3e1c7fd25d9866ae"
+        "snapshotId": "2b066c7bcfc78042783f3bebc25b936ba0c316b7"
       }
-    ]
+    ],
+    "transientError": {
+      "reasons": [
+        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://www.tiktok.com/community-guidelines/en/privacy-security/?cgversion=2025H2update'"
+      ]
+    }
   }
 }
