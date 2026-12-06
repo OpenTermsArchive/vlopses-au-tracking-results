@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-11-20T01:18:26.374Z",
+    "date": "2026-12-06T14:04:17.970Z",
     "serviceName": "Google Maps",
     "sourceDocuments": [
       {
@@ -15,7 +15,7 @@
           "div[jscontroller=\"FqLSBc\"]"
         ],
         "mimeType": "text/html",
-        "snapshotId": "5a591b45c144ec513d19acd163ef92ec63a7a63b"
+        "snapshotId": "f3cd6407cbbbd5dddd01ecb54131fb84c66845bd"
       },
       {
         "id": "help-terms_maps",
@@ -25,7 +25,7 @@
           "img"
         ],
         "mimeType": "text/html",
-        "snapshotId": "5dc598d3659dfd0dc9ccdc1570da074858af83ef"
+        "snapshotId": "d6d2e429b1578d5ecb6ecd99bf2acbde5158d41f"
       },
       {
         "id": "business-answer-9292476",
@@ -37,8 +37,13 @@
           "h2:contains(\"Related resources\")"
         ],
         "mimeType": "text/html",
-        "snapshotId": "a9e23c4b783e8f5014f0ab45694b6275ef493800"
+        "snapshotId": "2e7cb4be9320815000ebc078ee95d45289a9bf10"
       }
-    ]
+    ],
+    "transientError": {
+      "reasons": [
+        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://support.google.com/business/answer/9292476'"
+      ]
+    }
   }
 }
