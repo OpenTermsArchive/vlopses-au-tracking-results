@@ -1,12 +1,12 @@
 {
-  "runId": "ota-run-57bc89f3-3e63-4a4b-973d-aeaa5ffc0145",
+  "runId": "ota-run-e43e1091-ec82-49b4-8c26-9b89b0041126",
   "collectionId": "vlopses-au",
   "schedule": "30 */12 * * *",
   "lastRun": {
-    "startDate": "2026-12-06T00:30:11.150Z",
-    "endDate": "2026-12-06T02:12:46.181Z",
+    "startDate": "2026-12-06T12:30:10.925Z",
+    "endDate": null,
     "engineVersion": "17.0.2",
-    "status": "completed"
+    "status": "in_progress"
   },
   "declarations": {
     "commit": "cc080553f356cb276cc79600dff02479c96f626f",
@@ -14,51 +14,17 @@
     "terms": 199
   },
   "tracked": {
-    "ok": 161,
-    "failed": 35
+    "ok": 0,
+    "failed": 0
   },
   "coverage": {
-    "processed": 196,
+    "processed": 0,
     "skipped": []
   },
   "transitions": {
-    "newFailures": [
-      {
-        "serviceId": "Snapchat",
-        "termsType": "Trackers Policy"
-      },
-      {
-        "serviceId": "Snapchat",
-        "termsType": "Editorial Policy"
-      },
-      {
-        "serviceId": "Snapchat",
-        "termsType": "Developer Terms"
-      },
-      {
-        "serviceId": "Snapchat",
-        "termsType": "Data Processor Agreement"
-      },
-      {
-        "serviceId": "Snapchat",
-        "termsType": "Content Monetisation Policy"
-      }
-    ],
+    "newFailures": [],
     "recoveries": [],
-    "reasonChanges": [
-      {
-        "serviceId": "Bing",
-        "termsType": "Terms of Service"
-      },
-      {
-        "serviceId": "Snapchat",
-        "termsType": "Privacy Policy"
-      },
-      {
-        "serviceId": "Snapchat",
-        "termsType": "Commercial Terms"
-      }
-    ]
+    "reasonChanges": []
   },
-  "transientErrors": 2
+  "transientErrors": 0
 }
