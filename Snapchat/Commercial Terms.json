@@ -1,70 +1,75 @@
 {
   "status": "failed",
   "event": {
-    "date": "2026-12-05T13:50:53.606Z",
+    "date": "2026-12-06T02:07:21.539Z",
     "serviceName": "Snapchat",
     "sourceDocuments": [
       {
         "id": "terms-snap-conversion",
         "fetch": "https://www.snap.com/terms/snap-conversion",
         "select": ".sdsm-page",
-        "mimeType": "text/html",
-        "snapshotId": "123028208d7dceeebca53b917938fbd49484b680"
+        "mimeType": null,
+        "snapshotId": null
       },
       {
         "id": "terms-snap-audience-match",
         "fetch": "https://www.snap.com/terms/snap-audience-match",
         "select": ".sdsm-page",
-        "mimeType": "text/html",
-        "snapshotId": "c3aba0cec544247b517c9f14e08258ed471ac72e"
+        "mimeType": null,
+        "snapshotId": null
       },
       {
         "id": "terms-cst",
         "fetch": "https://www.snap.com/terms/cst",
         "select": ".sdsm-page",
-        "mimeType": "text/html",
-        "snapshotId": "b3303fa1bab5606d0af77bc49eec10f983e2ee05"
+        "mimeType": null,
+        "snapshotId": null
       },
       {
         "id": "terms-catalog",
         "fetch": "https://www.snap.com/terms/catalog",
         "select": ".sdsm-page",
-        "mimeType": "text/html",
-        "snapshotId": "544b3e2ac62cbac44ec3fb9b9eca0859da6beae6"
+        "mimeType": null,
+        "snapshotId": null
       },
       {
         "id": "terms-self-serve-advertising",
         "fetch": "https://www.snap.com/terms/self-serve-advertising",
         "select": ".sdsm-page",
-        "mimeType": "text/html",
-        "snapshotId": "0ef892799157d4c979dd9522d3501f5db610c343"
+        "mimeType": null,
+        "snapshotId": null
       },
       {
         "id": "terms-local",
         "fetch": "https://www.snap.com/terms/local",
         "select": ".sdsm-page",
-        "mimeType": "text/html",
-        "snapshotId": "7746f251e828bea1480542798df6181f73537dd0"
+        "mimeType": null,
+        "snapshotId": null
       },
       {
         "id": "terms-business-services",
         "fetch": "https://www.snap.com/terms/business-services",
         "select": ".sdsm-page",
-        "mimeType": "text/html",
-        "snapshotId": "bcc0adf20729ee23bd4aed3798662b7f1864b06c"
+        "mimeType": null,
+        "snapshotId": null
       },
       {
         "id": "terms-payment",
         "fetch": "https://www.snap.com/terms/payment",
         "select": ".sdsm-page",
-        "mimeType": "text/html",
-        "snapshotId": "7100aee6fe1d8492dafe2d7026d3b1348cd3acc3"
+        "mimeType": null,
+        "snapshotId": null
       }
     ],
     "reasons": [
-      "[extraction] Extract failed: The provided selector \".sdsm-page\" matches an empty content in the web page at 'https://www.snap.com/terms/snap-conversion'",
-      "[extraction] Extract failed: The provided selector \".sdsm-page\" matches an empty content in the web page at 'https://www.snap.com/terms/business-services'",
-      "[extraction] Extract failed: The provided selector \".sdsm-page\" matches an empty content in the web page at 'https://www.snap.com/terms/payment'"
+      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://www.snap.com/terms/snap-conversion'",
+      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://www.snap.com/terms/snap-audience-match'",
+      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://www.snap.com/terms/cst'",
+      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://www.snap.com/terms/catalog'",
+      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://www.snap.com/terms/self-serve-advertising'",
+      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://www.snap.com/terms/local'",
+      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://www.snap.com/terms/business-services'",
+      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://www.snap.com/terms/payment'"
     ]
   }
 }
