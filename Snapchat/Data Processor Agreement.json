@@ -1,7 +1,7 @@
 {
-  "status": "ok",
+  "status": "failed",
   "event": {
-    "date": "2026-11-29T01:48:01.707Z",
+    "date": "2026-12-06T02:07:12.958Z",
     "serviceName": "Snapchat",
     "sourceDocuments": [
       {
@@ -12,9 +12,12 @@
           "header",
           "footer"
         ],
-        "mimeType": "text/html",
-        "snapshotId": "7e4346c8a76cd211fd95d7986d6361de4ffac65e"
+        "mimeType": null,
+        "snapshotId": null
       }
+    ],
+    "reasons": [
+      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://www.snap.com/terms/data-processing-agreement'"
     ]
   }
 }
