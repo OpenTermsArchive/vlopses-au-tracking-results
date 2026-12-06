@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-09-30T01:20:56.590Z",
+    "date": "2026-12-06T14:04:54.912Z",
     "serviceName": "Google Maps",
     "sourceDocuments": [
       {
@@ -12,8 +12,13 @@
           "nav"
         ],
         "mimeType": "text/html",
-        "snapshotId": "76a52ba24593a32a45195a8709781844f4d0aade"
+        "snapshotId": "4dc0cf299be32ff7d6cb32f102b614ddb2383e08"
       }
-    ]
+    ],
+    "transientError": {
+      "reasons": [
+        "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://cloud.google.com/maps-platform/terms/maps-prohibited-territories'"
+      ]
+    }
   }
 }
