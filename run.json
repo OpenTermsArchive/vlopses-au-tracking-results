@@ -1,12 +1,12 @@
 {
-  "runId": "ota-run-408493c6-f2cc-42bc-ac7a-74f643245ae1",
+  "runId": "ota-run-f7c3a0f5-952a-4cc2-bdcc-0ef62f35f792",
   "collectionId": "vlopses-au",
   "schedule": "30 */12 * * *",
   "lastRun": {
-    "startDate": "2026-12-07T00:30:10.798Z",
-    "endDate": "2026-12-07T02:09:59.461Z",
+    "startDate": "2026-12-07T12:30:10.830Z",
+    "endDate": null,
     "engineVersion": "17.0.2",
-    "status": "completed"
+    "status": "in_progress"
   },
   "declarations": {
     "commit": "cc080553f356cb276cc79600dff02479c96f626f",
@@ -14,47 +14,17 @@
     "terms": 199
   },
   "tracked": {
-    "ok": 154,
-    "failed": 41
+    "ok": 0,
+    "failed": 0
   },
   "coverage": {
-    "processed": 195,
+    "processed": 0,
     "skipped": []
   },
   "transitions": {
-    "newFailures": [
-      {
-        "serviceId": "Snapchat",
-        "termsType": "Law Enforcement Guidelines"
-      },
-      {
-        "serviceId": "Google Maps",
-        "termsType": "Developer Terms"
-      },
-      {
-        "serviceId": "Google Maps",
-        "termsType": "Acceptable Use Policy"
-      },
-      {
-        "serviceId": "Google Maps",
-        "termsType": "Service Level Agreement"
-      },
-      {
-        "serviceId": "Google Maps",
-        "termsType": "Restricted Use Policy"
-      },
-      {
-        "serviceId": "Google Play",
-        "termsType": "Brand Guidelines"
-      }
-    ],
+    "newFailures": [],
     "recoveries": [],
-    "reasonChanges": [
-      {
-        "serviceId": "Bing",
-        "termsType": "Terms of Service"
-      }
-    ]
+    "reasonChanges": []
   },
   "transientErrors": 0
 }
