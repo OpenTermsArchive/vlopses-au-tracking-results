@@ -1,7 +1,7 @@
 {
-  "status": "ok",
+  "status": "failed",
   "event": {
-    "date": "2026-09-30T01:22:26.958Z",
+    "date": "2026-12-07T02:07:31.662Z",
     "serviceName": "Google Play",
     "sourceDocuments": [
       {
@@ -12,9 +12,12 @@
           "div[role=\"navigation\"]",
           ".devsite-ads"
         ],
-        "mimeType": "text/html",
-        "snapshotId": "e195dd5de849d9f6249b90611764c1956cafd61a"
+        "mimeType": null,
+        "snapshotId": null
       }
+    ],
+    "reasons": [
+      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://developer.android.com/distribute/marketing-tools/brand-guidelines'"
     ]
   }
 }
