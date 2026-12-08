@@ -1,7 +1,7 @@
 {
-  "status": "ok",
+  "status": "failed",
   "event": {
-    "date": "2026-11-03T13:31:43.154Z",
+    "date": "2026-12-08T13:24:44.391Z",
     "serviceName": "Instagram",
     "sourceDocuments": [
       {
@@ -16,8 +16,8 @@
           "[id='Related Articles']"
         ],
         "executeClientScripts": true,
-        "mimeType": "text/html",
-        "snapshotId": "0671f616ff545a69c3a94373f159699f113d91c6"
+        "mimeType": null,
+        "snapshotId": null
       },
       {
         "id": "policies-other-policies-terms-of-service",
@@ -33,7 +33,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "02df8ff3c1494cdcc18e49bdc78da19c5d8f5d3c"
+        "snapshotId": "52902753418110cf3d8f228ebc35458dce5e717c"
       },
       {
         "id": "legal-ai-terms",
@@ -46,8 +46,11 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "6cc0404b512365403bdd4e358cefd98c6eeb52bf"
+        "snapshotId": "55988afac903c2601631d015d80c7d2eca9cd738"
       }
+    ],
+    "reasons": [
+      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://help.instagram.com/581066165581870'"
     ]
   }
 }
