@@ -1,7 +1,7 @@
 {
-  "status": "ok",
+  "status": "failed",
   "event": {
-    "date": "2026-12-08T02:04:56.746Z",
+    "date": "2026-12-08T13:56:40.093Z",
     "serviceName": "Google Maps",
     "sourceDocuments": [
       {
@@ -11,14 +11,12 @@
         "remove": [
           "nav"
         ],
-        "mimeType": "text/html",
-        "snapshotId": "9812b3529ff52139916eaa3aa0eed810b11d4f8f"
+        "mimeType": null,
+        "snapshotId": null
       }
     ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://cloud.google.com/maps-platform/terms/aup'"
-      ]
-    }
+    "reasons": [
+      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://cloud.google.com/maps-platform/terms/aup'"
+    ]
   }
 }
