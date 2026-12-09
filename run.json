@@ -4,9 +4,9 @@
   "schedule": "30 */12 * * *",
   "lastRun": {
     "startDate": "2026-12-09T12:30:10.546Z",
-    "endDate": null,
+    "endDate": "2026-12-09T14:09:34.994Z",
     "engineVersion": "17.0.2",
-    "status": "in_progress"
+    "status": "completed"
   },
   "declarations": {
     "commit": "cc080553f356cb276cc79600dff02479c96f626f",
@@ -14,17 +14,48 @@
     "terms": 199
   },
   "tracked": {
-    "ok": 0,
-    "failed": 0
+    "ok": 157,
+    "failed": 38
   },
   "coverage": {
-    "processed": 0,
+    "processed": 195,
     "skipped": []
   },
   "transitions": {
-    "newFailures": [],
-    "recoveries": [],
-    "reasonChanges": []
+    "newFailures": [
+      {
+        "serviceId": "Snapchat",
+        "termsType": "Community Guidelines"
+      }
+    ],
+    "recoveries": [
+      {
+        "serviceId": "AliExpress",
+        "termsType": "Marketplace Sellers Conditions"
+      },
+      {
+        "serviceId": "Google Maps",
+        "termsType": "Acceptable Use Policy"
+      },
+      {
+        "serviceId": "Google Maps",
+        "termsType": "Service Level Agreement"
+      },
+      {
+        "serviceId": "Google Maps",
+        "termsType": "Restricted Use Policy"
+      }
+    ],
+    "reasonChanges": [
+      {
+        "serviceId": "Bing",
+        "termsType": "Terms of Service"
+      },
+      {
+        "serviceId": "Google Maps",
+        "termsType": "Developer Terms"
+      }
+    ]
   },
-  "transientErrors": 0
+  "transientErrors": 3
 }
