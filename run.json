@@ -1,12 +1,12 @@
 {
-  "runId": "ota-run-c0fe679b-3949-4b4d-99cc-6f81bf391252",
+  "runId": "ota-run-fa706ea8-a79f-47f4-ae8f-68fbb9f900ab",
   "collectionId": "vlopses-au",
   "schedule": "30 */12 * * *",
   "lastRun": {
-    "startDate": "2026-12-08T12:30:10.518Z",
-    "endDate": "2026-12-08T13:59:18.409Z",
+    "startDate": "2026-12-09T00:30:12.068Z",
+    "endDate": null,
     "engineVersion": "17.0.2",
-    "status": "completed"
+    "status": "in_progress"
   },
   "declarations": {
     "commit": "cc080553f356cb276cc79600dff02479c96f626f",
@@ -14,55 +14,17 @@
     "terms": 199
   },
   "tracked": {
-    "ok": 152,
-    "failed": 43
+    "ok": 0,
+    "failed": 0
   },
   "coverage": {
-    "processed": 195,
+    "processed": 0,
     "skipped": []
   },
   "transitions": {
-    "newFailures": [
-      {
-        "serviceId": "Google Shopping",
-        "termsType": "Marketplace Sellers Conditions"
-      },
-      {
-        "serviceId": "Instagram",
-        "termsType": "Terms of Service"
-      },
-      {
-        "serviceId": "Instagram",
-        "termsType": "Content Monetisation Policy"
-      },
-      {
-        "serviceId": "Google Maps",
-        "termsType": "Acceptable Use Policy"
-      },
-      {
-        "serviceId": "Google Maps",
-        "termsType": "Service Level Agreement"
-      },
-      {
-        "serviceId": "Google Maps",
-        "termsType": "Restricted Use Policy"
-      }
-    ],
+    "newFailures": [],
     "recoveries": [],
-    "reasonChanges": [
-      {
-        "serviceId": "Instagram",
-        "termsType": "Copyright Claims Policy"
-      },
-      {
-        "serviceId": "Bing",
-        "termsType": "Terms of Service"
-      },
-      {
-        "serviceId": "Google Maps",
-        "termsType": "Developer Terms"
-      }
-    ]
+    "reasonChanges": []
   },
   "transientErrors": 0
 }
