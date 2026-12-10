@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-09T13:24:05.940Z",
+    "date": "2026-12-10T14:08:30.363Z",
     "serviceName": "Google Play",
     "sourceDocuments": [
       {
@@ -20,7 +20,7 @@
         "remove": ".example,.scClientFeedbackInlineFeedbacklinkroot",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "3c9e0ff400ee0e082546d76dc8f2dde62cd565c9"
+        "snapshotId": "c5cd59d90785ef7bb7a03b9e60b3fc4761a4452b"
       },
       {
         "id": "googleplay-android-developer-answer-9878810",
@@ -29,7 +29,7 @@
         "remove": ".example,.scClientFeedbackInlineFeedbacklinkroot",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "fd42e08e98f68e4131de21f579f09f428a345b92"
+        "snapshotId": "f6a9456ddc91f5f34193ce6db5335762a7109aa7"
       },
       {
         "id": "googleplay-android-developer-answer-11917020",
@@ -38,7 +38,7 @@
         "remove": ".example,.scClientFeedbackInlineFeedbacklinkroot",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "78df583285d6836cce9479ede5c45a457af607aa"
+        "snapshotId": "d43a9b7eaf086bed38a0a84aa698dfd4f56c3a68"
       },
       {
         "id": "googleplay-android-developer-answer-9876821",
@@ -47,7 +47,7 @@
         "remove": ".example,.scClientFeedbackInlineFeedbacklinkroot",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "78ccd369b184d7fc945e76e9488ee0d57609541e"
+        "snapshotId": "660a2ec7559e5b0f97ae159a4d6b4a670089449f"
       },
       {
         "id": "googleplay-android-developer-answer-9877032",
@@ -56,7 +56,7 @@
         "remove": ".example,.scClientFeedbackInlineFeedbacklinkroot",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "3c545d225be7512f3b49f8bb89a2c92b77257463"
+        "snapshotId": "493326d91ee485278ea6a4ab830c2d73371dedea"
       },
       {
         "id": "googleplay-android-developer-answer-9878877",
@@ -65,7 +65,7 @@
         "remove": ".example,.scClientFeedbackInlineFeedbacklinkroot",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "05c26acdbf96c75575be6e47ca20e5bca66e7e68"
+        "snapshotId": "bac22d0f24ddd38efdfbd7fc732f73167c275f2e"
       },
       {
         "id": "googleplay-android-developer-answer-9876937",
@@ -74,7 +74,7 @@
         "remove": ".example,.scClientFeedbackInlineFeedbacklinkroot",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "cfa4c4c9bf1a6b4ce8bf9af42671dcaf98f5771e"
+        "snapshotId": "868562c6c078272e4cd86f2fb3b7c6fc71bdc895"
       },
       {
         "id": "googleplay-android-developer-answer-13607354",
@@ -83,7 +83,7 @@
         "remove": ".example,.scClientFeedbackInlineFeedbacklinkroot",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "c495e79763de10a3dafedbdcd83da4c8d712e907"
+        "snapshotId": "5cec3194df40cfb4d97a25a5c064149db218150d"
       },
       {
         "id": "googleplay-android-developer-answer-13985936",
@@ -92,7 +92,7 @@
         "remove": ".example,.scClientFeedbackInlineFeedbacklinkroot",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "5198544d7b346221d3973373d3e0160542aa9d49"
+        "snapshotId": "4402aab9c9bc027c0053e4686d4c4d3ec06a04b2"
       },
       {
         "id": "googleplay-android-developer-answer-16302285",
@@ -101,7 +101,7 @@
         "remove": ".example,.scClientFeedbackInlineFeedbacklinkroot",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "5be7ba76e370bd6de383003b071f78beb13d0509"
+        "snapshotId": "d50b16f427a727306f033cc1a27ad1219c7977d0"
       },
       {
         "id": "googleplay-android-developer-answer-16273414",
@@ -110,7 +110,7 @@
         "remove": ".example,.scClientFeedbackInlineFeedbacklinkroot",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "581b56200e5aae692d2c5f266a8555b6bea5aa6d"
+        "snapshotId": "163ca6678a1a8566d2bb4741125176ba71dc0fa5"
       },
       {
         "id": "googleplay-android-developer-answer-9888689",
@@ -119,7 +119,7 @@
         "remove": ".example,.scClientFeedbackInlineFeedbacklinkroot",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "bb9b01fb4d965df11438135a1471a5a65f07f6f5"
+        "snapshotId": "b370dd4576a583838fc70d67ef38e105fd8ff26f"
       },
       {
         "id": "googleplay-android-developer-answer-9888380",
@@ -128,7 +128,7 @@
         "remove": ".example,.scClientFeedbackInlineFeedbacklinkroot",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "b7f98d9ca9deb7e5db58c2d88be54985c0c043cf"
+        "snapshotId": "52800ce477003ef6f1404db263eb4496e20424d6"
       },
       {
         "id": "googleplay-android-developer-answer-9888374",
@@ -137,7 +137,7 @@
         "remove": ".example,.scClientFeedbackInlineFeedbacklinkroot",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "f07ea4d466956bd693ba32e87710f3e23921ceec"
+        "snapshotId": "bc0a838580743e78a9b0366c7d5eb6e7fe2a6d07"
       },
       {
         "id": "googleplay-android-developer-answer-9970222",
@@ -146,7 +146,7 @@
         "remove": ".example,.scClientFeedbackInlineFeedbacklinkroot",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "946044634135e04d4649b64f37ac65d2422b95db"
+        "snapshotId": "62cad8f222078ecd36789184d71c82349d192685"
       },
       {
         "id": "googleplay-android-developer-answer-11189134",
@@ -155,7 +155,7 @@
         "remove": ".example,.scClientFeedbackInlineFeedbacklinkroot",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "b5931b8cd025a1d082203258974add6a6971b363"
+        "snapshotId": "eb64292fb8d7e873fb3144d984790c799440ca9c"
       },
       {
         "id": "googleplay-android-developer-answer-9969955",
@@ -164,7 +164,7 @@
         "remove": ".example,.scClientFeedbackInlineFeedbacklinkroot",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "f6ba922bb2eac7fb1fc6cc4db230762d0ab64639"
+        "snapshotId": "d98820a82a63fddcb19cfede14a57981a4561608"
       },
       {
         "id": "googleplay-android-developer-answer-9969861",
@@ -173,7 +173,7 @@
         "remove": ".example,.scClientFeedbackInlineFeedbacklinkroot",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "096b5c29f288ad2f725d118d8243e9cd14f6621c"
+        "snapshotId": "0466c8cb0ceb57f0c67aee77df67de9f1af2f58a"
       },
       {
         "id": "googleplay-android-developer-answer-10148323",
@@ -182,7 +182,7 @@
         "remove": ".example,.scClientFeedbackInlineFeedbacklinkroot",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "8aad83ac6e9ffe2c8bae027906fc0077b484fa2e"
+        "snapshotId": "0e51f0f5295bcfd77e70741f5f6e6dc8b2d9c3f0"
       },
       {
         "id": "googleplay-android-developer-answer-9857753",
@@ -191,7 +191,7 @@
         "remove": ".example,.scClientFeedbackInlineFeedbacklinkroot",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "cc53e3dca913c3491baf62267e6b13848e78abea"
+        "snapshotId": "db420448c9a33680d6ab18c74c4e0d8bf05377b7"
       },
       {
         "id": "googleplay-android-developer-answer-9899004",
@@ -200,7 +200,7 @@
         "remove": ".example,.scClientFeedbackInlineFeedbacklinkroot",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "a5490e2bf1ed4909373b9479f3c495e951853bbf"
+        "snapshotId": "34960cfad50b52e3c11bd696ebe94838251c13b7"
       },
       {
         "id": "googleplay-android-developer-answer-9898842",
@@ -209,7 +209,7 @@
         "remove": ".example,.scClientFeedbackInlineFeedbacklinkroot",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "45c03677813a05dac5ae78b0c68c4111de591f8e"
+        "snapshotId": "d21ce1b949c578c4dc3587d9b7d95f963de50959"
       },
       {
         "id": "googleplay-android-developer-answer-9898684",
@@ -218,7 +218,7 @@
         "remove": ".example,.scClientFeedbackInlineFeedbacklinkroot",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "03b3c5fff00b5030bf0c1c8f9e94a32f983780ee"
+        "snapshotId": "e42d74ff86401396698c5c7f3c765c56013d7bac"
       },
       {
         "id": "googleplay-android-developer-answer-9935326",
@@ -227,7 +227,7 @@
         "remove": ".example,.scClientFeedbackInlineFeedbacklinkroot",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "1b5c8198f146245513aa378ee271e7a909693ee5"
+        "snapshotId": "b60147a180491663d2fe145325f60549b8d41ce5"
       },
       {
         "id": "googleplay-android-developer-answer-9899034",
@@ -236,7 +236,7 @@
         "remove": ".example,.scClientFeedbackInlineFeedbacklinkroot",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "002c23ad2b2569879be3f2044dbe0886011cd99e"
+        "snapshotId": "83b75f51ec3af627a85cefc96cb27125fbe21bd2"
       },
       {
         "id": "googleplay-android-developer-answer-9898783",
@@ -245,7 +245,7 @@
         "remove": ".example,.scClientFeedbackInlineFeedbacklinkroot",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "e5fbd4fc7fc78d098de6b2dcde8bb605a807a306"
+        "snapshotId": "221383581ad096ae5cffcff711b59e61d0cc85ca"
       },
       {
         "id": "googleplay-android-developer-answer-9893335",
@@ -254,7 +254,7 @@
         "remove": ".example,.scClientFeedbackInlineFeedbacklinkroot",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "0c08151e283bf9dd71fff79256d4224ef7fe383a"
+        "snapshotId": "e00b2587716917aa89e4ed3abe000ceb152e9ec4"
       },
       {
         "id": "googleplay-android-developer-answer-10146128",
@@ -263,7 +263,7 @@
         "remove": ".example,.scClientFeedbackInlineFeedbacklinkroot",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "5cd30a5bdb65a15001fd7b6acf600406b2499745"
+        "snapshotId": "e7725d51ae6c9628f5ad617bd443e1361d015476"
       },
       {
         "id": "googleplay-android-developer-answer-9899234",
@@ -272,7 +272,7 @@
         "remove": ".example,.scClientFeedbackInlineFeedbacklinkroot",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "9dd45348bc6ffa06dcdd590dfc37e9b07d362987"
+        "snapshotId": "337f11c88445d479b99e79320649c723d0e7a143"
       },
       {
         "id": "googleplay-android-developer-answer-9899142",
@@ -281,7 +281,7 @@
         "remove": ".example,.scClientFeedbackInlineFeedbacklinkroot",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "109be5618cbd51e935c8b6030cda5107d67c14b7"
+        "snapshotId": "2b6b918857db3bc0a7fa617070cf801100371546"
       },
       {
         "id": "googleplay-android-developer-answer-9958766",
@@ -290,7 +290,7 @@
         "remove": ".example,.scClientFeedbackInlineFeedbacklinkroot",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "ce0de461ce6651cd59a326603b8b3a698ab00f8c"
+        "snapshotId": "b159fd021bacf72da3ca923c4c271fb91b1ac4fe"
       },
       {
         "id": "googleplay-android-developer-answer-9959788",
@@ -299,8 +299,13 @@
         "remove": ".example,.scClientFeedbackInlineFeedbacklinkroot",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "3f4e82530727ad62b8762d4394637a7f826bca78"
+        "snapshotId": "e98c6324f477bdc388485dc1d74ece7360086755"
       }
-    ]
+    ],
+    "transientError": {
+      "reasons": [
+        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://support.google.com/googleplay/android-developer/answer/16273414?hl=en-IE'"
+      ]
+    }
   }
 }
