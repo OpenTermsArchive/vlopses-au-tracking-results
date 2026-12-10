@@ -1,12 +1,12 @@
 {
-  "runId": "ota-run-88197180-424e-4824-a8fd-4d1503f4758e",
+  "runId": "ota-run-40d94f29-d166-4833-a4e2-c85e4673c86d",
   "collectionId": "vlopses-au",
   "schedule": "30 */12 * * *",
   "lastRun": {
-    "startDate": "2026-12-10T00:30:11.190Z",
-    "endDate": "2026-12-10T02:07:51.431Z",
+    "startDate": "2026-12-10T12:30:10.600Z",
+    "endDate": null,
     "engineVersion": "17.0.2",
-    "status": "completed"
+    "status": "in_progress"
   },
   "declarations": {
     "commit": "cc080553f356cb276cc79600dff02479c96f626f",
@@ -14,44 +14,17 @@
     "terms": 199
   },
   "tracked": {
-    "ok": 155,
-    "failed": 40
+    "ok": 0,
+    "failed": 0
   },
   "coverage": {
-    "processed": 195,
+    "processed": 0,
     "skipped": []
   },
   "transitions": {
-    "newFailures": [
-      {
-        "serviceId": "Google Maps",
-        "termsType": "Acceptable Use Policy"
-      },
-      {
-        "serviceId": "Google Maps",
-        "termsType": "Service Level Agreement"
-      },
-      {
-        "serviceId": "Google Maps",
-        "termsType": "Restricted Use Policy"
-      }
-    ],
-    "recoveries": [
-      {
-        "serviceId": "Snapchat",
-        "termsType": "Community Guidelines"
-      }
-    ],
-    "reasonChanges": [
-      {
-        "serviceId": "Bing",
-        "termsType": "Terms of Service"
-      },
-      {
-        "serviceId": "Google Maps",
-        "termsType": "Developer Terms"
-      }
-    ]
+    "newFailures": [],
+    "recoveries": [],
+    "reasonChanges": []
   },
   "transientErrors": 0
 }
