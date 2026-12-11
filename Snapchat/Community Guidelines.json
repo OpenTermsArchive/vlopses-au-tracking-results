@@ -1,7 +1,7 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2026-12-11T01:49:49.008Z",
+    "date": "2026-12-11T13:48:32.986Z",
     "serviceName": "Snapchat",
     "sourceDocuments": [
       {
@@ -15,7 +15,7 @@
           "img"
         ],
         "mimeType": "text/html",
-        "snapshotId": "ff93d01c7fa49c25db37f44274f9b12b7c8597a1"
+        "snapshotId": "1ee5bbe1fe75bbe5ddf551a409e61537936ffb74"
       },
       {
         "id": "privacy-transparency-community-guidelines-severe-harm",
@@ -27,7 +27,7 @@
           "footer"
         ],
         "mimeType": "text/html",
-        "snapshotId": "0bfe12ad59b2eb021fce598ecc25f9c8233b7533"
+        "snapshotId": "0cbaea2a5c341426f287671e4b450685c8cba35d"
       },
       {
         "id": "policy-policy-community-guidelines-threats-violence-harm",
@@ -51,7 +51,7 @@
           "footer"
         ],
         "mimeType": "text/html",
-        "snapshotId": "6f142430cb0b00c09d1e87e20786a1e417f5e542"
+        "snapshotId": "f7d0a5d4af2d879bc89e89b6a1459e0e4ee5ffbc"
       },
       {
         "id": "policy-policy-community-guidelines-hateful-content-terrorism-violent-extremism",
@@ -63,7 +63,7 @@
           "footer"
         ],
         "mimeType": "text/html",
-        "snapshotId": "c4dcced5243f99275438b89664dd8e5b80d7cc07"
+        "snapshotId": "ee6b48e9ef11fa4bf08cdcb7399b9e4d5eb4d556"
       },
       {
         "id": "policy-policy-community-guidelines-harassment-bullying",
@@ -75,7 +75,7 @@
           "footer"
         ],
         "mimeType": "text/html",
-        "snapshotId": "79c3a716020a8a1825199e1771c4f9b65565892f"
+        "snapshotId": "2fcfb7209f0d7a672b4c0e2aa8e1566a608da96d"
       },
       {
         "id": "policy-policy-community-guidelines-sexual-content",
@@ -87,7 +87,7 @@
           "footer"
         ],
         "mimeType": "text/html",
-        "snapshotId": "aba65ddc5a9f290536e6cc419fb7904b397fa173"
+        "snapshotId": "214e6da9817cdee2a4496755173eb3dfe1102652"
       },
       {
         "id": "policy-policy-community-guidelines-harmful-false-deceptive-practices",
@@ -97,11 +97,8 @@
           ".sdsm-block-boundary"
         ],
         "mimeType": "text/html",
-        "snapshotId": "1befe2455b13130ee6191d413c7b8c9928cbc5bb"
+        "snapshotId": "8ac58032921383bed3eb9226edc08dc5ad06efbc"
       }
-    ],
-    "reasons": [
-      "[extraction] Extract failed: The provided selector \"main\" matches an empty content in the web page at 'https://values.snap.com/privacy/transparency/community-guidelines/severe-harm'"
     ]
   }
 }
