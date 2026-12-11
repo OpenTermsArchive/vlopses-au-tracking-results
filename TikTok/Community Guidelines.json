@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-06T13:53:52.565Z",
+    "date": "2026-12-11T14:12:06.353Z",
     "serviceName": "TikTok",
     "sourceDocuments": [
       {
@@ -16,7 +16,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "ded07d285da6ce1d8b43f9bcc44fe13eee091329"
+        "snapshotId": "8bc9428b1b8f4f0ca4f2fc6214147eb2dd0e04e7"
       },
       {
         "id": "community-guidelines-en-community-principles",
@@ -30,7 +30,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "4b5039cc2ff9e29aa37396a51d1fbc059b54e520"
+        "snapshotId": "897b594f606e541d80fe44445cae1a464cbb36f0"
       },
       {
         "id": "safety-en-policies-and-engagement-youth-safety",
@@ -44,7 +44,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "85d5198fd2535a0785eebc75fce2780a3901d9d9"
+        "snapshotId": "032efd80b188b1f4ee5aeab93d80cafbc16a96ee"
       },
       {
         "id": "community-guidelines-en-safety-civility",
@@ -58,7 +58,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "7eba7d0b08bf9305e2524b125db48744a060f15f"
+        "snapshotId": "70a67abcbed5ab37d412ae38c1ed25d63bdce1c4"
       },
       {
         "id": "community-guidelines-en-mental-behavioral-health",
@@ -72,7 +72,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "11316f387eb8dd7e34ee481e0de585d50b506e6d"
+        "snapshotId": "f5c2201b2584a08ed9108ac9fb9c2422f7efe2f9"
       },
       {
         "id": "community-guidelines-en-sensitive-mature-themes",
@@ -86,7 +86,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "ba3817d2c604fb28a7766ddb2fc2ecce214ab327"
+        "snapshotId": "a6ed407007dbe7e947aa5c6a290f4842111fd1ce"
       },
       {
         "id": "community-guidelines-en-integrity-authenticity",
@@ -100,7 +100,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "0801f6cfb96d42e6a5dd8a4a717e845e25a01d2e"
+        "snapshotId": "fd0f9bbf4e6b541e2b4495fbf26cd42f576d7c24"
       },
       {
         "id": "community-guidelines-en-regulated-commercial-activities",
@@ -114,7 +114,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "94c8fee2c8d8aa7c69554e7b2b3d3d89627af627"
+        "snapshotId": "a5300deaf4fa635daaa778068e8c9e4cde88d2e6"
       },
       {
         "id": "community-guidelines-en-privacy-security",
@@ -128,7 +128,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "3b613f907400109e5a19de4e0a687e8aca6d23d2"
+        "snapshotId": "b4b7be9a3bf10e3eff34ba30d85ff20aeb73b594"
       },
       {
         "id": "safety-en-policies-and-engagement-fyf-standards",
@@ -142,7 +142,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "ca0062f5cb949ea54f2aa68b4dc93c7e62a55413"
+        "snapshotId": "ece6416f479f3f55d28d0a64279c2131ea07d403"
       },
       {
         "id": "community-guidelines-en-accounts-features",
@@ -156,7 +156,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "8881c0f3a5fd5da621317bc19e64977cf9b93f4e"
+        "snapshotId": "ed1ba06eca2f516d0ae1135b7bd8b415e2d0c519"
       },
       {
         "id": "community-guidelines-en-enforcement",
@@ -170,8 +170,23 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "2b066c7bcfc78042783f3bebc25b936ba0c316b7"
+        "snapshotId": "91470f08768c48f80788637c37912060d0a84058"
       }
-    ]
+    ],
+    "transientError": {
+      "reasons": [
+        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://www.tiktok.com/community-guidelines/en/community-principles/?cgversion=2025H2update'",
+        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://www.tiktok.com/safety/en/policies-and-engagement/youth-safety?cgversion=2025H2update'",
+        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://www.tiktok.com/community-guidelines/en/safety-civility/?cgversion=2025H2update'",
+        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://www.tiktok.com/community-guidelines/en/mental-behavioral-health/?cgversion=2025H2update'",
+        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://www.tiktok.com/community-guidelines/en/sensitive-mature-themes/?cgversion=2025H2update'",
+        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://www.tiktok.com/community-guidelines/en/integrity-authenticity/?cgversion=2025H2update'",
+        "[fetch] Fetch failed: Received HTTP code 500 when trying to fetch 'https://www.tiktok.com/community-guidelines/en/regulated-commercial-activities/?cgversion=2025H2update'",
+        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://www.tiktok.com/community-guidelines/en/privacy-security/?cgversion=2025H2update'",
+        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://www.tiktok.com/safety/en/policies-and-engagement/fyf-standards?cgversion=2025H2update'",
+        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://www.tiktok.com/community-guidelines/en/accounts-features/?cgversion=2025H2update'",
+        "[fetch] Fetch failed: Received HTTP code 500 when trying to fetch 'https://www.tiktok.com/community-guidelines/en/enforcement/?cgversion=2025H2update'"
+      ]
+    }
   }
 }
