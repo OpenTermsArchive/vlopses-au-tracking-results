@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-11T14:12:06.353Z",
+    "date": "2026-12-12T01:58:24.603Z",
     "serviceName": "TikTok",
     "sourceDocuments": [
       {
@@ -16,7 +16,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "8bc9428b1b8f4f0ca4f2fc6214147eb2dd0e04e7"
+        "snapshotId": "c0d1eee57118f8923d3ebab89a8c5f6271c91d0f"
       },
       {
         "id": "community-guidelines-en-community-principles",
@@ -44,7 +44,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "032efd80b188b1f4ee5aeab93d80cafbc16a96ee"
+        "snapshotId": "b65480be1fe47496900da4233d26f7af7c37092d"
       },
       {
         "id": "community-guidelines-en-safety-civility",
@@ -58,7 +58,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "70a67abcbed5ab37d412ae38c1ed25d63bdce1c4"
+        "snapshotId": "a1fb8114f17ed9e487921dc6e0ef59af56413a6a"
       },
       {
         "id": "community-guidelines-en-mental-behavioral-health",
@@ -72,7 +72,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "f5c2201b2584a08ed9108ac9fb9c2422f7efe2f9"
+        "snapshotId": "8848daee3f8ec75248ff9ddc19652986515fe489"
       },
       {
         "id": "community-guidelines-en-sensitive-mature-themes",
@@ -114,7 +114,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "a5300deaf4fa635daaa778068e8c9e4cde88d2e6"
+        "snapshotId": "2b20b919799accabdfb485d69e4de7e2d67a8c60"
       },
       {
         "id": "community-guidelines-en-privacy-security",
@@ -172,21 +172,6 @@
         "mimeType": "text/html",
         "snapshotId": "91470f08768c48f80788637c37912060d0a84058"
       }
-    ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://www.tiktok.com/community-guidelines/en/community-principles/?cgversion=2025H2update'",
-        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://www.tiktok.com/safety/en/policies-and-engagement/youth-safety?cgversion=2025H2update'",
-        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://www.tiktok.com/community-guidelines/en/safety-civility/?cgversion=2025H2update'",
-        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://www.tiktok.com/community-guidelines/en/mental-behavioral-health/?cgversion=2025H2update'",
-        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://www.tiktok.com/community-guidelines/en/sensitive-mature-themes/?cgversion=2025H2update'",
-        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://www.tiktok.com/community-guidelines/en/integrity-authenticity/?cgversion=2025H2update'",
-        "[fetch] Fetch failed: Received HTTP code 500 when trying to fetch 'https://www.tiktok.com/community-guidelines/en/regulated-commercial-activities/?cgversion=2025H2update'",
-        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://www.tiktok.com/community-guidelines/en/privacy-security/?cgversion=2025H2update'",
-        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://www.tiktok.com/safety/en/policies-and-engagement/fyf-standards?cgversion=2025H2update'",
-        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://www.tiktok.com/community-guidelines/en/accounts-features/?cgversion=2025H2update'",
-        "[fetch] Fetch failed: Received HTTP code 500 when trying to fetch 'https://www.tiktok.com/community-guidelines/en/enforcement/?cgversion=2025H2update'"
-      ]
-    }
+    ]
   }
 }
