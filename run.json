@@ -1,12 +1,12 @@
 {
-  "runId": "ota-run-a0fa9a2c-ad38-491c-b11a-1c0cb5b9f1da",
+  "runId": "ota-run-44d2d949-1c05-45db-bc19-4917ce7453e8",
   "collectionId": "vlopses-au",
   "schedule": "30 */12 * * *",
   "lastRun": {
-    "startDate": "2026-12-12T12:30:10.821Z",
-    "endDate": "2026-12-12T14:22:20.382Z",
+    "startDate": "2026-12-13T00:30:10.867Z",
+    "endDate": null,
     "engineVersion": "17.0.2",
-    "status": "completed"
+    "status": "in_progress"
   },
   "declarations": {
     "commit": "cc080553f356cb276cc79600dff02479c96f626f",
@@ -14,27 +14,17 @@
     "terms": 199
   },
   "tracked": {
-    "ok": 154,
-    "failed": 41
+    "ok": 0,
+    "failed": 0
   },
   "coverage": {
-    "processed": 195,
+    "processed": 0,
     "skipped": []
   },
   "transitions": {
-    "newFailures": [
-      {
-        "serviceId": "AliExpress",
-        "termsType": "Marketplace Sellers Conditions"
-      }
-    ],
+    "newFailures": [],
     "recoveries": [],
-    "reasonChanges": [
-      {
-        "serviceId": "Bing",
-        "termsType": "Terms of Service"
-      }
-    ]
+    "reasonChanges": []
   },
   "transientErrors": 0
 }
