@@ -1,7 +1,7 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2026-12-10T02:05:25.274Z",
+    "date": "2026-12-15T01:19:28.309Z",
     "serviceName": "Google Maps",
     "sourceDocuments": [
       {
@@ -14,8 +14,8 @@
         "remove": [
           "nav"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "349193f13d90345538c926c00f626d033391d527"
       },
       {
         "id": "maps-platform-terms-tssg",
@@ -27,13 +27,9 @@
         "remove": [
           "nav"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "98afadd4ea5e71ab287211c8c3f7e4fcb61474e4"
       }
-    ],
-    "reasons": [
-      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://cloud.google.com/maps-platform/terms/sla'",
-      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://cloud.google.com/maps-platform/terms/tssg'"
     ]
   }
 }
