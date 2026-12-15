@@ -4,9 +4,9 @@
   "schedule": "30 */12 * * *",
   "lastRun": {
     "startDate": "2026-12-15T00:30:11.770Z",
-    "endDate": null,
+    "endDate": "2026-12-15T02:11:08.546Z",
     "engineVersion": "17.0.2",
-    "status": "in_progress"
+    "status": "completed"
   },
   "declarations": {
     "commit": "cc080553f356cb276cc79600dff02479c96f626f",
@@ -14,17 +14,47 @@
     "terms": 199
   },
   "tracked": {
-    "ok": 0,
-    "failed": 0
+    "ok": 161,
+    "failed": 35
   },
   "coverage": {
-    "processed": 0,
+    "processed": 196,
     "skipped": []
   },
   "transitions": {
     "newFailures": [],
-    "recoveries": [],
-    "reasonChanges": []
+    "recoveries": [
+      {
+        "serviceId": "Google Maps",
+        "termsType": "Developer Terms"
+      },
+      {
+        "serviceId": "Google Maps",
+        "termsType": "Acceptable Use Policy"
+      },
+      {
+        "serviceId": "Google Maps",
+        "termsType": "Service Level Agreement"
+      },
+      {
+        "serviceId": "Google Maps",
+        "termsType": "Restricted Use Policy"
+      },
+      {
+        "serviceId": "Google Play",
+        "termsType": "Brand Guidelines"
+      },
+      {
+        "serviceId": "YouTube",
+        "termsType": "Developer Terms"
+      }
+    ],
+    "reasonChanges": [
+      {
+        "serviceId": "Bing",
+        "termsType": "Terms of Service"
+      }
+    ]
   },
-  "transientErrors": 0
+  "transientErrors": 1
 }
