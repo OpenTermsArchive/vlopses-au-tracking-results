@@ -1,7 +1,7 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2026-12-10T02:05:22.196Z",
+    "date": "2026-12-15T01:19:05.548Z",
     "serviceName": "Google Maps",
     "sourceDocuments": [
       {
@@ -11,7 +11,7 @@
           ".main-article"
         ],
         "mimeType": "text/html",
-        "snapshotId": "7e04517d63658a4e467eeae4c3c30c93c64033ef"
+        "snapshotId": "5b8f2b4a974f25f644b52e0c53a4794e3628b0a1"
       },
       {
         "id": "maps-platform-terms-maps-service-terms",
@@ -23,8 +23,8 @@
         "remove": [
           "nav"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "6883604bd80e65ced3d9f3db88f72e226a24d478"
       },
       {
         "id": "maps-platform-terms-maps-services",
@@ -36,8 +36,8 @@
         "remove": [
           "nav"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "d74eaac9603fda37edfa4645e6916f630201317e"
       },
       {
         "id": "maps-documentation-mobility-services-terms",
@@ -53,14 +53,9 @@
           ".devsite-thumb-label",
           ".devsite-thumbs"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "db475c1cd646d1c836d9a70e4497407a1ba16b45"
       }
-    ],
-    "reasons": [
-      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://cloud.google.com/maps-platform/terms/maps-service-terms'",
-      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://cloud.google.com/maps-platform/terms/maps-services'",
-      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://developers.google.com/maps/documentation/mobility/services/terms'"
     ]
   }
 }
