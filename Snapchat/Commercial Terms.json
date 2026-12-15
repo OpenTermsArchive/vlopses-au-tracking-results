@@ -1,15 +1,15 @@
 {
   "status": "failed",
   "event": {
-    "date": "2026-12-06T02:07:21.539Z",
+    "date": "2026-12-15T14:08:56.244Z",
     "serviceName": "Snapchat",
     "sourceDocuments": [
       {
         "id": "terms-snap-conversion",
         "fetch": "https://www.snap.com/terms/snap-conversion",
         "select": ".sdsm-page",
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "af8330fc5f5cfdf8d35e0d0268df10f47591e993"
       },
       {
         "id": "terms-snap-audience-match",
@@ -62,7 +62,6 @@
       }
     ],
     "reasons": [
-      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://www.snap.com/terms/snap-conversion'",
       "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://www.snap.com/terms/snap-audience-match'",
       "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://www.snap.com/terms/cst'",
       "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://www.snap.com/terms/catalog'",
