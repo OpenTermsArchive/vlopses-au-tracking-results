@@ -1,12 +1,12 @@
 {
-  "runId": "ota-run-da21bc18-ba9b-41a7-99e5-40ba89e77ef4",
+  "runId": "ota-run-125c541f-e657-4523-9079-0f93d32ac196",
   "collectionId": "vlopses-au",
   "schedule": "30 */12 * * *",
   "lastRun": {
-    "startDate": "2026-12-14T12:30:10.701Z",
-    "endDate": "2026-12-14T14:26:15.038Z",
+    "startDate": "2026-12-15T00:30:11.770Z",
+    "endDate": null,
     "engineVersion": "17.0.2",
-    "status": "completed"
+    "status": "in_progress"
   },
   "declarations": {
     "commit": "cc080553f356cb276cc79600dff02479c96f626f",
@@ -14,26 +14,17 @@
     "terms": 199
   },
   "tracked": {
-    "ok": 155,
-    "failed": 41
+    "ok": 0,
+    "failed": 0
   },
   "coverage": {
-    "processed": 196,
+    "processed": 0,
     "skipped": []
   },
   "transitions": {
     "newFailures": [],
     "recoveries": [],
-    "reasonChanges": [
-      {
-        "serviceId": "Bing",
-        "termsType": "Terms of Service"
-      },
-      {
-        "serviceId": "Bing",
-        "termsType": "Copyright Claims Policy"
-      }
-    ]
+    "reasonChanges": []
   },
-  "transientErrors": 1
+  "transientErrors": 0
 }
