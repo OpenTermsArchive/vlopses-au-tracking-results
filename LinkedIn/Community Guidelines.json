@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-15T02:08:53.108Z",
+    "date": "2026-12-15T13:44:58.079Z",
     "serviceName": "LinkedIn",
     "sourceDocuments": [
       {
@@ -10,90 +10,85 @@
         "select": "main",
         "remove": "div.banner__image-container",
         "mimeType": "text/html",
-        "snapshotId": "17cc6ceeb425e4541f904646d34a67636206803c"
+        "snapshotId": "446277f8db60f0c88eff6888fb2a1db0334e19f3"
       },
       {
         "id": "help-linkedin-answer-a1342754",
         "fetch": "https://www.linkedin.com/help/linkedin/answer/a1342754/",
         "select": "main",
         "mimeType": "text/html",
-        "snapshotId": "8ed8b41fe7d0924f4f6a1945dba6b183f7bd1d15"
+        "snapshotId": "54ab909f838138894b9b9e86e7b1cf10e17ac982"
       },
       {
         "id": "help-linkedin-answer-a1342756",
         "fetch": "https://www.linkedin.com/help/linkedin/answer/a1342756/",
         "select": "main",
         "mimeType": "text/html",
-        "snapshotId": "6b514c1d329d91db6f27e4bf077b7dccc0850f25"
+        "snapshotId": "3173fcdf1aba765612ea9cc65e12bc4eeca13802"
       },
       {
         "id": "help-linkedin-answer-a1336770",
         "fetch": "https://www.linkedin.com/help/linkedin/answer/a1336770/",
         "select": "main",
         "mimeType": "text/html",
-        "snapshotId": "6ea8b5d04dce9ac038f19a425298ce31a8b8e384"
+        "snapshotId": "d624a81aaa2311da9d381230e24dc5a8f356f44a"
       },
       {
         "id": "help-linkedin-answer-a1349151",
         "fetch": "https://www.linkedin.com/help/linkedin/answer/a1349151/",
         "select": "main",
         "mimeType": "text/html",
-        "snapshotId": "e479aba81ec4911004d4eb738e69aca614cc53c6"
+        "snapshotId": "48a76bc7ad4aa96c95605afc2911a9e71a33b10b"
       },
       {
         "id": "help-linkedin-answer-a1342780",
         "fetch": "https://www.linkedin.com/help/linkedin/answer/a1342780/",
         "select": "main",
         "mimeType": "text/html",
-        "snapshotId": "9b18182f33d4bda5bbb0575b065a08b95f279f7e"
+        "snapshotId": "7d43643b310a4a445fb6bb6d07eada65957a08d3"
       },
       {
         "id": "help-linkedin-answer-a1340752",
         "fetch": "https://www.linkedin.com/help/linkedin/answer/a1340752/",
         "select": "main",
         "mimeType": "text/html",
-        "snapshotId": "5ac18fd5515851620d17edaab9d1284426b54b90"
+        "snapshotId": "62286975602189cc3fb03dc221096841befae129"
       },
       {
         "id": "help-linkedin-answer-a1338803",
         "fetch": "https://www.linkedin.com/help/linkedin/answer/a1338803/",
         "select": "main",
         "mimeType": "text/html",
-        "snapshotId": "69d20f69dd75a6aad06b3530fc5f4889f97b3e73"
+        "snapshotId": "45ab2c4b62d5e4eadb72abe96d706d7bf2ddfbea"
       },
       {
         "id": "help-linkedin-answer-a1339812",
         "fetch": "https://www.linkedin.com/help/linkedin/answer/a1339812/",
         "select": "main",
         "mimeType": "text/html",
-        "snapshotId": "aecf09368c1bb3de0c950a7d9a9ad7ce6147bf54"
+        "snapshotId": "189a4fb0f0a432c47c8e2ea817d2b71d35852996"
       },
       {
         "id": "help-linkedin-answer-a1337770",
         "fetch": "https://www.linkedin.com/help/linkedin/answer/a1337770/",
         "select": "main",
         "mimeType": "text/html",
-        "snapshotId": "ab690877b57db7a4d2a4562ba96f21ffde0741c8"
+        "snapshotId": "d5a9ac854724f5f40800a9637c272d0589b1c5a9"
       },
       {
         "id": "help-linkedin-answer-a1338800",
         "fetch": "https://www.linkedin.com/help/linkedin/answer/a1338800/",
         "select": "main",
         "mimeType": "text/html",
-        "snapshotId": "f86d2ae82cbfdca34b6ed4f420b47e64a4a9450a"
+        "snapshotId": "f60cfc2933ecd3d69413429de246077ca78de854"
       },
       {
         "id": "help-linkedin-answer-a1338787",
         "fetch": "https://www.linkedin.com/help/linkedin/answer/a1338787/",
         "select": "main",
         "mimeType": "text/html",
-        "snapshotId": "e6a1c7940e86bc65bffb45565c4fccf77e628dae"
+        "snapshotId": "6f99d913a696c25ee217de5c1be67f44f85c04be"
       }
-    ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://www.linkedin.com/help/linkedin/answer/a1342756/'"
-      ]
-    }
+    ]
   }
 }
