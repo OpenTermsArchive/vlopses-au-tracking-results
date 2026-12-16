@@ -1,12 +1,12 @@
 {
-  "runId": "ota-run-c3edcf49-1c5b-4730-a5aa-94b6d7c5184d",
+  "runId": "ota-run-4440f53a-7a65-4aa1-b390-953f67c317d1",
   "collectionId": "vlopses-au",
   "schedule": "30 */12 * * *",
   "lastRun": {
-    "startDate": "2026-12-16T00:30:11.445Z",
-    "endDate": "2026-12-16T02:09:09.617Z",
+    "startDate": "2026-12-16T12:30:11.221Z",
+    "endDate": null,
     "engineVersion": "17.0.2",
-    "status": "completed"
+    "status": "in_progress"
   },
   "declarations": {
     "commit": "cc080553f356cb276cc79600dff02479c96f626f",
@@ -14,40 +14,17 @@
     "terms": 199
   },
   "tracked": {
-    "ok": 162,
-    "failed": 33
+    "ok": 0,
+    "failed": 0
   },
   "coverage": {
-    "processed": 195,
+    "processed": 0,
     "skipped": []
   },
   "transitions": {
-    "newFailures": [
-      {
-        "serviceId": "Instagram",
-        "termsType": "Copyright Claims Policy"
-      }
-    ],
-    "recoveries": [
-      {
-        "serviceId": "Snapchat",
-        "termsType": "Editorial Policy"
-      }
-    ],
-    "reasonChanges": [
-      {
-        "serviceId": "Bing",
-        "termsType": "Terms of Service"
-      },
-      {
-        "serviceId": "Snapchat",
-        "termsType": "Terms of Service"
-      },
-      {
-        "serviceId": "Snapchat",
-        "termsType": "Commercial Terms"
-      }
-    ]
+    "newFailures": [],
+    "recoveries": [],
+    "reasonChanges": []
   },
-  "transientErrors": 1
+  "transientErrors": 0
 }
