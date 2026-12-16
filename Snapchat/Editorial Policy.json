@@ -1,7 +1,7 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2026-12-06T02:07:11.007Z",
+    "date": "2026-12-16T02:07:03.040Z",
     "serviceName": "Snapchat",
     "sourceDocuments": [
       {
@@ -12,12 +12,14 @@
           "header",
           "footer"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "73f1382b12393b91374b2511c0634f4bc1e485c6"
       }
     ],
-    "reasons": [
-      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://www.snap.com/content-recommendation-guidelines'"
-    ]
+    "transientError": {
+      "reasons": [
+        "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://www.snap.com/content-recommendation-guidelines'"
+      ]
+    }
   }
 }
