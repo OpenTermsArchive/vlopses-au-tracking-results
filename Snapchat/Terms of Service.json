@@ -1,7 +1,7 @@
 {
   "status": "failed",
   "event": {
-    "date": "2026-12-16T14:06:13.308Z",
+    "date": "2026-12-17T02:05:44.269Z",
     "serviceName": "Snapchat",
     "sourceDocuments": [
       {
@@ -35,8 +35,8 @@
           "header",
           ".footer"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "e7cdcb453986c7eb0f2bc88c5677fc2858a2b275"
       },
       {
         "id": "policies-pcd",
@@ -75,7 +75,6 @@
     "reasons": [
       "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://www.snap.com/terms'",
       "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://www.snap.com/terms/paid-features'",
-      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://www.snap.com/terms/my-selfie'",
       "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://www.snap.com/policies/pcd'",
       "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://www.snap.com/terms/create-geofilter'",
       "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://www.snap.com/terms/lens-studio-terms'"
