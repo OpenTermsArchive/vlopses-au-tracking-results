@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-17T02:05:51.252Z",
+    "date": "2026-12-17T13:49:59.173Z",
     "serviceName": "Snapchat",
     "sourceDocuments": [
       {
@@ -13,13 +13,8 @@
           "footer"
         ],
         "mimeType": "text/html",
-        "snapshotId": "06051161fe9b594c0206b679897387d2afb66bf8"
+        "snapshotId": "043b26976e2f0789b3bcb2f2a29aa736d46e67a1"
       }
-    ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://www.snap.com/cookie-policy'"
-      ]
-    }
+    ]
   }
 }
