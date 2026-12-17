@@ -1,7 +1,7 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2026-12-06T02:07:14.525Z",
+    "date": "2026-12-17T13:50:19.262Z",
     "serviceName": "Snapchat",
     "sourceDocuments": [
       {
@@ -13,7 +13,7 @@
           "footer"
         ],
         "mimeType": "text/html",
-        "snapshotId": "f6135730805ae97f2da69535d2c9b2471fae388d"
+        "snapshotId": "818a19b2974ff601fc3bdacb895bbcf63c24f7d1"
       },
       {
         "id": "monetization-terms",
@@ -23,12 +23,9 @@
           "header",
           "footer"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "3d15db5ae090ebb4c14732dd9842cb3d6c130d2a"
       }
-    ],
-    "reasons": [
-      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://www.snap.com/monetization-terms'"
     ]
   }
 }
