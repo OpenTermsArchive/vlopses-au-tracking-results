@@ -1,7 +1,7 @@
 {
   "status": "failed",
   "event": {
-    "date": "2026-12-16T14:05:38.003Z",
+    "date": "2026-12-17T02:05:27.437Z",
     "serviceName": "Bing",
     "sourceDocuments": [
       {
@@ -18,7 +18,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "30c2f6aaf1229a665302862757ded1ebcf1f8035"
+        "snapshotId": "d3f0fe55a2a8d58fe1cdcd83b1ba300ef6788d92"
       },
       {
         "id": "en-au-microsoft-copilot-for-individuals-termsofuse",
@@ -31,7 +31,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "ae70aef8ba548b484f0eda9b2113c92bf3cec450"
+        "snapshotId": "2ca3ae106822287edcc67a2a133653055f0e27b0"
       },
       {
         "id": "",
@@ -44,7 +44,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "b9222b8c0babcdcf5173cbd9bf4532793db38a84"
+        "snapshotId": "3ddb5a3e0b5ccdd4710bb83d1e33fad3080a04df"
       },
       {
         "id": "en-au-legal-terms-of-use",
@@ -59,8 +59,8 @@
           "footer"
         ],
         "executeClientScripts": true,
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "a6a120260b941ed775caeabb9895a1a4adf500a5"
       },
       {
         "id": "terms-EndUserTerms",
@@ -77,11 +77,11 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": null
+        "snapshotId": "bfa11df16ecf85eed51a0e565951f5d6e189e600"
       }
     ],
     "reasons": [
-      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://www.microsoft.com/en-au/legal/terms-of-use'"
+      "[extraction] Extract failed: The provided selector \"[\"#mainContent\"]\" has no match in the web page at 'https://www.microsoft.com/en-au/microsoft-copilot/for-individuals/termsofuse'. This could be due to elements being removed before content selection if \"remove\" and \"select\" selectors match the same content."
     ]
   }
 }
