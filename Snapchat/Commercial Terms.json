@@ -1,7 +1,7 @@
 {
   "status": "failed",
   "event": {
-    "date": "2026-12-16T02:07:12.445Z",
+    "date": "2026-12-17T02:06:02.062Z",
     "serviceName": "Snapchat",
     "sourceDocuments": [
       {
@@ -57,8 +57,8 @@
         "id": "terms-payment",
         "fetch": "https://www.snap.com/terms/payment",
         "select": ".sdsm-page",
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "a41d6fbae87987926ca25e62bbb8cf2ca60c616f"
       }
     ],
     "reasons": [
@@ -68,8 +68,7 @@
       "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://www.snap.com/terms/catalog'",
       "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://www.snap.com/terms/self-serve-advertising'",
       "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://www.snap.com/terms/local'",
-      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://www.snap.com/terms/business-services'",
-      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://www.snap.com/terms/payment'"
+      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://www.snap.com/terms/business-services'"
     ]
   }
 }
