@@ -1,7 +1,7 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2026-12-17T13:50:17.517Z",
+    "date": "2026-12-18T01:49:12.540Z",
     "serviceName": "Snapchat",
     "sourceDocuments": [
       {
@@ -13,11 +13,8 @@
           "footer"
         ],
         "mimeType": "text/html",
-        "snapshotId": "6e56adfd4e67cb269df27363be0e3008bef4cf34"
+        "snapshotId": "acacb28c288a7f3c222d9ea6bb463debed840556"
       }
-    ],
-    "reasons": [
-      "[extraction] Extract failed: The provided selector \"main\" matches an empty content in the web page at 'https://www.snap.com/terms/data-processing-agreement'"
     ]
   }
 }
