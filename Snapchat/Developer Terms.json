@@ -1,7 +1,7 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2026-12-06T02:07:12.007Z",
+    "date": "2026-12-18T01:49:02.690Z",
     "serviceName": "Snapchat",
     "sourceDocuments": [
       {
@@ -12,12 +12,9 @@
           "header",
           "footer"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "aaff1f82c5a1952fe7f8fba23e4ac0eef07aac47"
       }
-    ],
-    "reasons": [
-      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://www.snap.com/terms/developer'"
     ]
   }
 }
