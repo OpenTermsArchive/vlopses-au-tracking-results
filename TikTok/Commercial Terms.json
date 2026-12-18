@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-18T02:06:52.699Z",
+    "date": "2026-12-18T13:57:27.185Z",
     "serviceName": "TikTok",
     "sourceDocuments": [
       {
@@ -15,7 +15,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "af41b98123c3383d46e798acb2ec7d3bde443747"
+        "snapshotId": "f140453ec24f00c054dab6420a225a19c5954bd7"
       },
       {
         "id": "i18n-official-policy-business-products-terms",
@@ -25,7 +25,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "d871920adfe2591013c0dc44955b9628efb13585"
+        "snapshotId": "9f9db6f1e31adb8029f8ee07447445bc4727752b"
       },
       {
         "id": "i18n-official-policy-commercial-terms-of-service",
@@ -47,11 +47,6 @@
         "mimeType": "text/html",
         "snapshotId": "471cef51db2ad36db32321c07ed37ef68f50b5a4"
       }
-    ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://ads.tiktok.com/i18n/official/policy/business-products-terms'"
-      ]
-    }
+    ]
   }
 }
