@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-11-16T01:58:14.647Z",
+    "date": "2026-12-18T02:06:52.699Z",
     "serviceName": "TikTok",
     "sourceDocuments": [
       {
@@ -15,7 +15,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "d45ff88c0d95abd6db196f587168987cbd406adc"
+        "snapshotId": "af41b98123c3383d46e798acb2ec7d3bde443747"
       },
       {
         "id": "i18n-official-policy-business-products-terms",
@@ -25,7 +25,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "83a410223ec6118b9ba1da34fb36ae55f3a0746c"
+        "snapshotId": "d871920adfe2591013c0dc44955b9628efb13585"
       },
       {
         "id": "i18n-official-policy-commercial-terms-of-service",
@@ -35,7 +35,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "97cf81aa1822ee0aa820791b3646ceec44adfeed"
+        "snapshotId": "086d01a0c822bd6b60fc8a09bbbed2c8c37500f6"
       },
       {
         "id": "i18n-official-policy-advertising-terms",
@@ -45,8 +45,13 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "c55f9cc7b99393127f77a91f5a33f572291ba28f"
+        "snapshotId": "471cef51db2ad36db32321c07ed37ef68f50b5a4"
       }
-    ]
+    ],
+    "transientError": {
+      "reasons": [
+        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://ads.tiktok.com/i18n/official/policy/business-products-terms'"
+      ]
+    }
   }
 }
