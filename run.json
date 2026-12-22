@@ -1,73 +1,30 @@
 {
-  "runId": "ota-run-42e606f3-f42a-4d2e-9688-c1ad10597761",
+  "runId": "ota-run-0b165d29-087b-4afc-9917-7bc1e72bf36b",
   "collectionId": "vlopses-au",
   "schedule": "30 */12 * * *",
   "lastRun": {
-    "startDate": "2026-12-22T00:30:11.278Z",
-    "endDate": "2026-12-22T02:21:29.872Z",
+    "startDate": "2026-12-22T12:30:11.073Z",
+    "endDate": null,
     "engineVersion": "17.1.0",
-    "status": "completed"
+    "status": "in_progress"
   },
   "declarations": {
-    "commit": "43a1ef768d6fd1480827b72b375e3d7a1e44b2f0",
+    "commit": "6a4da8568c68393573bafe25d9da68ce2fb583af",
     "services": 23,
     "terms": 199
   },
   "tracked": {
-    "ok": 164,
-    "failed": 31
+    "ok": 0,
+    "failed": 0
   },
   "coverage": {
-    "processed": 195,
+    "processed": 0,
     "skipped": []
   },
   "transitions": {
-    "newFailures": [
-      {
-        "serviceId": "Instagram",
-        "termsType": "Terms of Service"
-      },
-      {
-        "serviceId": "Snapchat",
-        "termsType": "Data Processor Agreement"
-      },
-      {
-        "serviceId": "YouTube",
-        "termsType": "Copyright Claims Policy"
-      },
-      {
-        "serviceId": "YouTube",
-        "termsType": "Community Guidelines"
-      },
-      {
-        "serviceId": "YouTube",
-        "termsType": "Content Monetisation Policy"
-      }
-    ],
-    "recoveries": [
-      {
-        "serviceId": "Bing",
-        "termsType": "Developer Terms"
-      },
-      {
-        "serviceId": "Google Play",
-        "termsType": "Community Guidelines"
-      },
-      {
-        "serviceId": "Snapchat",
-        "termsType": "Commercial Terms"
-      }
-    ],
-    "reasonChanges": [
-      {
-        "serviceId": "Instagram",
-        "termsType": "Copyright Claims Policy"
-      },
-      {
-        "serviceId": "Bing",
-        "termsType": "Terms of Service"
-      }
-    ]
+    "newFailures": [],
+    "recoveries": [],
+    "reasonChanges": []
   },
-  "transientErrors": 1
+  "transientErrors": 0
 }
