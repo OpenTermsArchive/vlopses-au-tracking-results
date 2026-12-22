@@ -1,7 +1,7 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2026-12-22T02:03:10.775Z",
+    "date": "2026-12-22T14:04:17.192Z",
     "serviceName": "YouTube",
     "sourceDocuments": [
       {
@@ -15,7 +15,7 @@
           ".mobile-only"
         ],
         "mimeType": "text/html",
-        "snapshotId": "588eb595b5ce53bd178761f06efa13a063e6f492"
+        "snapshotId": "96e37cbe30b398cb4fa16d30511ddfe6fc83a5c2"
       },
       {
         "id": "youtube-answer-2807684",
@@ -26,7 +26,7 @@
           ".inline-feedback__trackr"
         ],
         "mimeType": "text/html",
-        "snapshotId": "b39143c7abaab989386a80041d581d0d241b8d9a"
+        "snapshotId": "b7ff0c9fca6664a8b852d3186a0f47175a6113bb"
       },
       {
         "id": "youtube-answer-2797454",
@@ -38,11 +38,8 @@
           ".inline-feedback__trackr"
         ],
         "mimeType": "text/html",
-        "snapshotId": "824b0d6b52f2218d89708489262d518d601f56f9"
+        "snapshotId": "da1955995dea5bb3bf9bd96c53f5de9bdaf09eb4"
       }
-    ],
-    "reasons": [
-      "[extraction] Extract failed: The provided selector \".article-container\" has no match in the web page at 'https://support.google.com/youtube/answer/2807684'. This could be due to elements being removed before content selection if \"remove\" and \"select\" selectors match the same content."
     ]
   }
 }
