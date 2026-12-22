@@ -1,7 +1,7 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2026-12-21T14:09:15.843Z",
+    "date": "2026-12-22T00:59:43.540Z",
     "serviceName": "Bing",
     "sourceDocuments": [
       {
@@ -15,12 +15,9 @@
           "[aria-label=\"Show additional social media links\"]"
         ],
         "executeClientScripts": true,
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "8845f7c001e76ff76efdeb47809b712ef523a4d7"
       }
-    ],
-    "reasons": [
-      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://www.microsoft.com/en/bing/apis/legal'"
     ]
   }
 }
