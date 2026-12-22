@@ -1,52 +1,30 @@
 {
-  "runId": "ota-run-4084e174-e771-40d0-a755-655c9d8491ef",
+  "runId": "ota-run-42e606f3-f42a-4d2e-9688-c1ad10597761",
   "collectionId": "vlopses-au",
   "schedule": "30 */12 * * *",
   "lastRun": {
-    "startDate": "2026-12-21T12:30:11.511Z",
-    "endDate": "2026-12-21T14:11:30.902Z",
-    "engineVersion": "17.0.2",
-    "status": "completed"
+    "startDate": "2026-12-22T00:30:11.278Z",
+    "endDate": null,
+    "engineVersion": "17.1.0",
+    "status": "in_progress"
   },
   "declarations": {
-    "commit": "cc080553f356cb276cc79600dff02479c96f626f",
+    "commit": "43a1ef768d6fd1480827b72b375e3d7a1e44b2f0",
     "services": 23,
     "terms": 199
   },
   "tracked": {
-    "ok": 166,
-    "failed": 30
+    "ok": 0,
+    "failed": 0
   },
   "coverage": {
-    "processed": 196,
+    "processed": 0,
     "skipped": []
   },
   "transitions": {
-    "newFailures": [
-      {
-        "serviceId": "Google Play",
-        "termsType": "Community Guidelines"
-      },
-      {
-        "serviceId": "Bing",
-        "termsType": "Developer Terms"
-      }
-    ],
+    "newFailures": [],
     "recoveries": [],
-    "reasonChanges": [
-      {
-        "serviceId": "Instagram",
-        "termsType": "Copyright Claims Policy"
-      },
-      {
-        "serviceId": "Bing",
-        "termsType": "Terms of Service"
-      },
-      {
-        "serviceId": "Bing",
-        "termsType": "Copyright Claims Policy"
-      }
-    ]
+    "reasonChanges": []
   },
   "transientErrors": 0
 }
