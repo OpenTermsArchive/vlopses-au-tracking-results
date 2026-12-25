@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-09-30T01:12:18.268Z",
+    "date": "2026-12-25T14:17:46.128Z",
     "serviceName": "Facebook",
     "sourceDocuments": [
       {
@@ -25,7 +25,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "a37ec5960b276d5c198e40eb4d3f0030dad0fa52"
+        "snapshotId": "cefa881b6a237f85b8526394c1c51c2a2faadc66"
       },
       {
         "id": "help-507663689427413",
@@ -42,7 +42,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "c98f17f3b80426208917f5889017ba01b2fd5eea"
+        "snapshotId": "2e4f53cc00d46c7ec9c7fa9fc1e4140823b1f5cf"
       },
       {
         "id": "help-1378807958858854",
@@ -63,7 +63,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "1b0746d102ea091706214b561762468a64986773"
+        "snapshotId": "389c52249860a7947ec0365255d80bef4bbc3d88"
       },
       {
         "id": "help-349534658401968",
@@ -84,7 +84,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "fd46c476eab7f427b30c4e22b285b9d98f24fc62"
+        "snapshotId": "476fdc8809d71f26beedc17f874cf9fafeb92d72"
       },
       {
         "id": "help-1430594943641002",
@@ -105,7 +105,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "658e67ccc13c2ad2805f617bd3d4a222542b5e0e"
+        "snapshotId": "506239591d0a017a8141519e2634063ee215fc13"
       },
       {
         "id": "help-1378621128898663",
@@ -126,7 +126,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "2f332746dbff84d3de3cdc4244cff742e5762a51"
+        "snapshotId": "1d2b243d6d0eda81d5aef9d7c7fe275362ce4f5c"
       },
       {
         "id": "help-1823502941230538",
@@ -147,7 +147,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "9c3b61d2c208baba79531f10f737ccdec6cb419f"
+        "snapshotId": "59f6a558de841970d8d8a74dea4153800afbfadf"
       },
       {
         "id": "help-962020680598166",
@@ -168,7 +168,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "4c5b6031082b8455ed85d1310d7defcfc42638df"
+        "snapshotId": "4554ef9a964850fcb4f832054786b2ec0ae73f1e"
       },
       {
         "id": "help-719682678205946",
@@ -189,7 +189,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "4ca1e5be39fd712c3f7a79e8c1bda66eaa936736"
+        "snapshotId": "6c8952772e13303796ade4b1978482bde4074fac"
       },
       {
         "id": "help-339026683156879",
@@ -210,7 +210,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "2c7544e6a477b67ed5fac1d4dd2cb71e2d1bcb19"
+        "snapshotId": "e72cae59f1a21eabbe423d2a6d45415ebdedc02c"
       },
       {
         "id": "help-189778307789711",
@@ -231,7 +231,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "e9778bc9770b91c101226ee1d665041a1d2c29ba"
+        "snapshotId": "b2d6511aad4635fa896184c619ea6231d6ad9560"
       },
       {
         "id": "help-1900735080058381",
@@ -252,7 +252,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "8cdabcbc61738e78638e87e216b44f7ff9f02224"
+        "snapshotId": "3069a8fa1c8690935574b68cd029cc6f35bc0ab2"
       },
       {
         "id": "help-350712395302528",
@@ -273,7 +273,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "90ab36a3c79571cc8267ce9f3e9461fc4ac8b35e"
+        "snapshotId": "c3d579452f396dfb38f657d765b5d3daa4a413c3"
       },
       {
         "id": "help-191999230901156",
@@ -294,7 +294,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "9d2c1f948f5b305d4cf202f1e42ce7c4b5d4548c"
+        "snapshotId": "07f77c170368bf28503c60b65ffc5a3101766f3c"
       },
       {
         "id": "help-401678573192627",
@@ -315,7 +315,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "9aae487c135a3d3ed05e15a1a1dc2575273456d5"
+        "snapshotId": "19ba527e59c2e10a94fbb4cbd946ff80943ef283"
       },
       {
         "id": "help-1250304721728220",
@@ -336,7 +336,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "40940d21d31d371f5af885c5927a888d23584126"
+        "snapshotId": "508a5bf9f4c155064c0b024e088cc26008ccf4d1"
       },
       {
         "id": "help-1703586166530507",
@@ -357,7 +357,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "ecd014af362e6c0c5ccedbd8c13973c17df2269e"
+        "snapshotId": "0750a91ff3aa1243324a534c2e4ec992bdc875b0"
       },
       {
         "id": "help-303715969677454",
@@ -378,7 +378,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "8c26378e3a02fdd9fa56004e79cd5d7ff6b0bd1b"
+        "snapshotId": "6eee34b376a5500557aca759ee8ceaf17045939a"
       },
       {
         "id": "help-493458120789098",
@@ -399,7 +399,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "b206ba46918d4431651649c96e035a0a66967029"
+        "snapshotId": "07d338eb24ac965f160ebf087d4e380a195933cd"
       },
       {
         "id": "help-258317347704209",
@@ -420,7 +420,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "5bb539c1cc4ce3c732972482146959ac0595f1cd"
+        "snapshotId": "f95dad56b0075c0ce5dc162d4f4a12edb973abab"
       },
       {
         "id": "help-150318481705777",
@@ -441,7 +441,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "11667fe101c75d8c138277bdcaffcb7522dc9148"
+        "snapshotId": "2455e6b38c06c789459d0996b853cdb11b006b89"
       },
       {
         "id": "help-1206218382801108",
@@ -462,7 +462,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "3237dda3aa1b385e9d3d830f9b5f6a3b1af4e7e1"
+        "snapshotId": "d3d44e18833e93a6e4b2977dd544386bf98768ae"
       },
       {
         "id": "help-509605252475371",
@@ -483,7 +483,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "181eba7d5ff328f24a1a971b22b43d153c3208e6"
+        "snapshotId": "741841dd81ddff03a5633b9e8a325c4f5e691200"
       },
       {
         "id": "help-835772913244854",
@@ -504,7 +504,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "ba09102975e18f013c570feb3edeb47efd64baaa"
+        "snapshotId": "2ea0209071563264ab41595bd12b0613f4584ace"
       },
       {
         "id": "help-1020633957973118",
@@ -525,7 +525,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "94b9b2598cdc54ef1ff3e3f7e9334b4da407ed96"
+        "snapshotId": "7562d24ea1318037ac0880ea163ecfe68c37e983"
       },
       {
         "id": "help-116772962146447",
@@ -546,7 +546,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "29c744fae4644eebad76dcd3b6ca487faa8f561f"
+        "snapshotId": "e30121afd674c24894df5b50530deb5d3c545455"
       },
       {
         "id": "help-1145592148881382",
@@ -567,7 +567,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "8b956ecdf92d0a49eaf800f7b0ee218336c0139d"
+        "snapshotId": "5bdb6b4b0382073eb1ace1ae7dd5c8b6184acde2"
       },
       {
         "id": "help-1388077314536976",
@@ -588,7 +588,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "c72c0fa56649e82fbb9564faf788d14ac539a17c"
+        "snapshotId": "22a127d1e433fa71722fac23a99eaab760115770"
       },
       {
         "id": "help-697921770376427",
@@ -609,7 +609,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "f668d875c3fb26e7e731d8b5007b390414a8a5ed"
+        "snapshotId": "780a0f6845af4a2a07dd2e0d658bef8fcc3ae8ec"
       },
       {
         "id": "help-308895412492789",
@@ -630,7 +630,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "b27e1605f5f5034bd5dd38dab17552227a3828dd"
+        "snapshotId": "8a58b81770a5ddd760285306f60d3cecacc0eb01"
       },
       {
         "id": "help-337995452911154",
@@ -651,7 +651,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "a5f6da185dff7c4608be8c6a7fc5fe0890d62b40"
+        "snapshotId": "534548557d49cb0cf8947a8efe156090234221e7"
       },
       {
         "id": "help-225191540826940",
@@ -672,7 +672,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "1b895e7a240f07c4c7e35c4f1170c69af4195feb"
+        "snapshotId": "58f44d1fbab908d2c9055feff4b934fbfe9a77b6"
       },
       {
         "id": "help-444933372561104",
@@ -693,7 +693,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "6b2cd8313d33c721a020837a5b74022261731802"
+        "snapshotId": "fe83d875a67810e9b3f9c6d914b5d81800bbba56"
       },
       {
         "id": "help-365111110185763",
@@ -714,7 +714,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "2b449f4acc24357638c41808ebca5136a87b46df"
+        "snapshotId": "70979479ce0fc7870a593a423b1ff870f47fc778"
       },
       {
         "id": "help-265723950293778",
@@ -735,7 +735,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "0519ec1a9a798dee6dbee84c30f168d011f72532"
+        "snapshotId": "20061ed7613418273d9523dfd29f336b00192ddf"
       },
       {
         "id": "help-325058084212425",
@@ -756,7 +756,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "97786706a752194b2234e3c91669f7573e3544a2"
+        "snapshotId": "c61a443615aa8570a63335f4ed3dcb993e3f1b3a"
       },
       {
         "id": "help-190268144407210",
@@ -777,7 +777,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "4d147eb3c1fbd28735c3d66283a05b4eaa312b16"
+        "snapshotId": "f556641c7ceef71cc55511db21a7c7c7eb9cd007"
       },
       {
         "id": "help-231463960277847",
@@ -798,7 +798,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "fd9089052ee448603a4b0109c103933dfb0fcb45"
+        "snapshotId": "b1ee0ef8f17083753af7e5d317b4a843f0d3fcb0"
       },
       {
         "id": "help-297270237338088",
@@ -819,7 +819,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "3ae625baa80c6050104b618acb31a967448b4ab0"
+        "snapshotId": "f3a959e1f794be526d730f7096985ca606fbd954"
       },
       {
         "id": "help-364993690187480",
@@ -840,7 +840,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "b3f48d5527c257546f8393d146b601ae3db88c04"
+        "snapshotId": "e8246fa05553ccca93ef2d9dcd5b558b79d8800a"
       },
       {
         "id": "help-348831205149904",
@@ -861,8 +861,13 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "75774c7ef233187a76de02f665072114538fa543"
+        "snapshotId": "349d5b3474e3c5ec586f0041310359324540e943"
       }
-    ]
+    ],
+    "transientError": {
+      "reasons": [
+        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://www.facebook.com/help/258317347704209'"
+      ]
+    }
   }
 }
