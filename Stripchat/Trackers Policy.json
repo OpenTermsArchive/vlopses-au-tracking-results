@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-09-30T01:56:16.699Z",
+    "date": "2026-12-27T14:08:01.417Z",
     "serviceName": "Stripchat",
     "sourceDocuments": [
       {
@@ -15,8 +15,13 @@
           ".page-section-notes"
         ],
         "mimeType": "text/html",
-        "snapshotId": "de0cf76c48190f0b4797ab39b763fd7c4ba775d4"
+        "snapshotId": "67d56c6fc4b331cb03296112b38f990f1c9822ed"
       }
-    ]
+    ],
+    "transientError": {
+      "reasons": [
+        "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://stripchat.com/cookies-policy'"
+      ]
+    }
   }
 }
