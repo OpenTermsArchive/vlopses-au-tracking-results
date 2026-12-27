@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-09-30T01:56:24.642Z",
+    "date": "2026-12-27T14:08:09.715Z",
     "serviceName": "Stripchat",
     "sourceDocuments": [
       {
@@ -15,8 +15,13 @@
           ".page-section-notes"
         ],
         "mimeType": "text/html",
-        "snapshotId": "1112a98282b8f7ecec785b21a8d7afd9877d753b"
+        "snapshotId": "8e1959cbe37e51a275021dd06a9a44f67d493c52"
       }
-    ]
+    ],
+    "transientError": {
+      "reasons": [
+        "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://stripchat.com/parental-control'"
+      ]
+    }
   }
 }
