@@ -1,7 +1,7 @@
 {
-  "status": "ok",
+  "status": "failed",
   "event": {
-    "date": "2026-12-27T01:49:01.435Z",
+    "date": "2026-12-28T01:49:20.874Z",
     "serviceName": "Snapchat",
     "sourceDocuments": [
       {
@@ -16,35 +16,35 @@
         "fetch": "https://www.snap.com/terms/snap-audience-match",
         "select": ".sdsm-page",
         "mimeType": "text/html",
-        "snapshotId": "a8306c11b67216a09562582241938da394372107"
+        "snapshotId": "c583ec41e5bf6f9e0fd88e0e346f46d2ae9d732d"
       },
       {
         "id": "terms-cst",
         "fetch": "https://www.snap.com/terms/cst",
         "select": ".sdsm-page",
         "mimeType": "text/html",
-        "snapshotId": "3cc378b24ffe096f04ad6df623315892b890af41"
+        "snapshotId": "ce74f7b3e2a943c78f6a21e004b181ade9a44136"
       },
       {
         "id": "terms-catalog",
         "fetch": "https://www.snap.com/terms/catalog",
         "select": ".sdsm-page",
         "mimeType": "text/html",
-        "snapshotId": "49edfac3f06ea99463626e209335ccbf0d126970"
+        "snapshotId": "93fbe8bb10c8c7cdeb3b1717377eb06dda6bc62a"
       },
       {
         "id": "terms-self-serve-advertising",
         "fetch": "https://www.snap.com/terms/self-serve-advertising",
         "select": ".sdsm-page",
         "mimeType": "text/html",
-        "snapshotId": "5a45a1afd9eff5c817ce50abcfa4f0b2fd66797c"
+        "snapshotId": "1339042eda70163e94a9c84ee959be701ac2b850"
       },
       {
         "id": "terms-local",
         "fetch": "https://www.snap.com/terms/local",
         "select": ".sdsm-page",
         "mimeType": "text/html",
-        "snapshotId": "8b59b021939fb3aef88f18d3be8bbbe74d3afe9e"
+        "snapshotId": "40978e998921e0ab9f9f17ffc1194a8cb7a0e461"
       },
       {
         "id": "terms-business-services",
@@ -60,6 +60,9 @@
         "mimeType": "text/html",
         "snapshotId": "91ebb06b5bfb3048da3178f4b725cb0e4b6fb3ea"
       }
+    ],
+    "reasons": [
+      "[extraction] Extract failed: The provided selector \".sdsm-page\" matches an empty content in the web page at 'https://www.snap.com/terms/self-serve-advertising'"
     ]
   }
 }
