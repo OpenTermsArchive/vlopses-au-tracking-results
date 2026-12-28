@@ -1,7 +1,7 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2026-12-28T01:30:48.489Z",
+    "date": "2026-12-28T13:33:47.416Z",
     "serviceName": "Instagram",
     "sourceDocuments": [
       {
@@ -16,12 +16,9 @@
           "[id='Related Articles']"
         ],
         "executeClientScripts": true,
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "2a3be71d34245ea381878efa518911b4e094eaba"
       }
-    ],
-    "reasons": [
-      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://help.instagram.com/494561080557017'"
     ]
   }
 }
