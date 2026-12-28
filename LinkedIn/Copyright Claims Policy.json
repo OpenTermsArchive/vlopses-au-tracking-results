@@ -1,7 +1,7 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2026-12-27T14:07:36.502Z",
+    "date": "2026-12-28T01:43:00.739Z",
     "serviceName": "LinkedIn",
     "sourceDocuments": [
       {
@@ -10,12 +10,9 @@
         "select": "main",
         "remove": "div.banner__image-container",
         "executeClientScripts": true,
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "c91c50ad4e26724ec856a7fabd2454d1eb785114"
       }
-    ],
-    "reasons": [
-      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://www.linkedin.com/legal/copyright-policy'"
     ]
   }
 }
