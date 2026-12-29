@@ -1,7 +1,7 @@
 {
   "status": "failed",
   "event": {
-    "date": "2026-12-29T01:50:28.454Z",
+    "date": "2026-12-29T13:51:46.288Z",
     "serviceName": "Snapchat",
     "sourceDocuments": [
       {
@@ -16,28 +16,28 @@
         "fetch": "https://www.snap.com/terms/snap-audience-match",
         "select": ".sdsm-page",
         "mimeType": "text/html",
-        "snapshotId": "f1ace4a5006bf11310bade6d18afd33c6af4a352"
+        "snapshotId": "fd2a7a1c5500a6836f7c7a4a6ba1bd8380fc27d2"
       },
       {
         "id": "terms-cst",
         "fetch": "https://www.snap.com/terms/cst",
         "select": ".sdsm-page",
         "mimeType": "text/html",
-        "snapshotId": "a432b327aa8b2bee49b6141f5c759ec512039e75"
+        "snapshotId": "e223437fa6fb9f16795708637729dec70ee7b8c9"
       },
       {
         "id": "terms-catalog",
         "fetch": "https://www.snap.com/terms/catalog",
         "select": ".sdsm-page",
         "mimeType": "text/html",
-        "snapshotId": "422ce7fcb2e3a0b0c46faa352963763ec9a5201e"
+        "snapshotId": "e03c909d76a42b8f66b14089a875e511fd1e009b"
       },
       {
         "id": "terms-self-serve-advertising",
         "fetch": "https://www.snap.com/terms/self-serve-advertising",
         "select": ".sdsm-page",
         "mimeType": "text/html",
-        "snapshotId": "aa37e88fd48ca5da464b9140e2cd2c40372f3559"
+        "snapshotId": "a34bad7ac547aa5936efbf172d599eb179aedb91"
       },
       {
         "id": "terms-local",
@@ -62,7 +62,9 @@
       }
     ],
     "reasons": [
-      "[extraction] Extract failed: The provided selector \".sdsm-page\" matches an empty content in the web page at 'https://www.snap.com/terms/snap-conversion'"
+      "[extraction] Extract failed: The provided selector \".sdsm-page\" matches an empty content in the web page at 'https://www.snap.com/terms/snap-conversion'",
+      "[extraction] Extract failed: The provided selector \".sdsm-page\" matches an empty content in the web page at 'https://www.snap.com/terms/snap-audience-match'",
+      "[extraction] Extract failed: The provided selector \".sdsm-page\" matches an empty content in the web page at 'https://www.snap.com/terms/self-serve-advertising'"
     ]
   }
 }
