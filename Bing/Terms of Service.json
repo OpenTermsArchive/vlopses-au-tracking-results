@@ -1,7 +1,7 @@
 {
   "status": "failed",
   "event": {
-    "date": "2026-12-30T14:21:24.505Z",
+    "date": "2026-12-31T02:21:09.354Z",
     "serviceName": "Bing",
     "sourceDocuments": [
       {
@@ -18,7 +18,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "629271f3b5ac4aa769233a08884fa1e1f1d836ca"
+        "snapshotId": "5c1b1f1e076e6a73275030fcdfd55c5d2cd775b9"
       },
       {
         "id": "en-au-microsoft-copilot-for-individuals-termsofuse",
@@ -30,8 +30,8 @@
           "a.copilot_brand"
         ],
         "executeClientScripts": true,
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "d41cc7e7fc913b73ca4924ace2c149b42b258cba"
       },
       {
         "id": "",
@@ -44,7 +44,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "eb56de3bd5fc4ed0fe07461aee000b3cb2b8c6a1"
+        "snapshotId": "4abbb14acecce63434bf1f315b98e1ee41362db4"
       },
       {
         "id": "en-au-legal-terms-of-use",
@@ -60,7 +60,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "f30477ab2e5ead6aaeb38c16ebd00a8b9f079d2b"
+        "snapshotId": "a1eeac61489bb8a682e3b7ca21a65008d95eba6d"
       },
       {
         "id": "terms-EndUserTerms",
@@ -77,11 +77,11 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": null
+        "snapshotId": "bfa11df16ecf85eed51a0e565951f5d6e189e600"
       }
     ],
     "reasons": [
-      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://www.microsoft.com/en-au/microsoft-copilot/for-individuals/termsofuse'"
+      "[extraction] Extract failed: The provided selector \"[\"#mainContent\"]\" has no match in the web page at 'https://www.microsoft.com/en-au/microsoft-copilot/for-individuals/termsofuse'. This could be due to elements being removed before content selection if \"remove\" and \"select\" selectors match the same content."
     ]
   }
 }
