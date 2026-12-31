@@ -1,7 +1,7 @@
 {
   "status": "failed",
   "event": {
-    "date": "2026-12-31T02:21:09.354Z",
+    "date": "2026-12-31T14:08:33.245Z",
     "serviceName": "Bing",
     "sourceDocuments": [
       {
@@ -18,7 +18,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "5c1b1f1e076e6a73275030fcdfd55c5d2cd775b9"
+        "snapshotId": "76dffef5f80d5531df2e286c3de1c880600f9fe5"
       },
       {
         "id": "en-au-microsoft-copilot-for-individuals-termsofuse",
@@ -30,8 +30,8 @@
           "a.copilot_brand"
         ],
         "executeClientScripts": true,
-        "mimeType": "text/html",
-        "snapshotId": "d41cc7e7fc913b73ca4924ace2c149b42b258cba"
+        "mimeType": null,
+        "snapshotId": null
       },
       {
         "id": "",
@@ -44,7 +44,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "4abbb14acecce63434bf1f315b98e1ee41362db4"
+        "snapshotId": "0fa8b85725e98f75241ae8770a91eba5ad53915d"
       },
       {
         "id": "en-au-legal-terms-of-use",
@@ -60,7 +60,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "a1eeac61489bb8a682e3b7ca21a65008d95eba6d"
+        "snapshotId": "ade1c9298d1a74a477a0e016e678681f0a4ca3d9"
       },
       {
         "id": "terms-EndUserTerms",
@@ -77,11 +77,11 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "bfa11df16ecf85eed51a0e565951f5d6e189e600"
+        "snapshotId": null
       }
     ],
     "reasons": [
-      "[extraction] Extract failed: The provided selector \"[\"#mainContent\"]\" has no match in the web page at 'https://www.microsoft.com/en-au/microsoft-copilot/for-individuals/termsofuse'. This could be due to elements being removed before content selection if \"remove\" and \"select\" selectors match the same content."
+      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://www.microsoft.com/en-au/microsoft-copilot/for-individuals/termsofuse'"
     ]
   }
 }
