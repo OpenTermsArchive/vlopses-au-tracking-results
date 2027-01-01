@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2027-01-01T02:13:47.769Z",
+    "date": "2027-01-01T13:59:20.154Z",
     "serviceName": "TikTok",
     "sourceDocuments": [
       {
@@ -172,11 +172,6 @@
         "mimeType": "text/html",
         "snapshotId": "55e42c3e3b8cafd3ffec19f79b2fe99bc78c2259"
       }
-    ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: Received HTTP code 502 when trying to fetch 'https://www.tiktok.com/community-guidelines/en/sensitive-mature-themes/?cgversion=2025H2update'"
-      ]
-    }
+    ]
   }
 }
