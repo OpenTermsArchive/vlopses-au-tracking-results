@@ -1,7 +1,7 @@
 {
   "status": "failed",
   "event": {
-    "date": "2027-01-01T02:09:46.828Z",
+    "date": "2027-01-01T14:24:35.734Z",
     "serviceName": "Bing",
     "sourceDocuments": [
       {
@@ -30,8 +30,8 @@
           "a.copilot_brand"
         ],
         "executeClientScripts": true,
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "77d6b5e696bb123d888c2519bd2883e6f1070a74"
       },
       {
         "id": "",
@@ -44,7 +44,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "c1c366a8e923b61f0062af7cf7369f9d3dc9ce30"
+        "snapshotId": "6429ef6f60f20862ae34b4726237c54654799e4b"
       },
       {
         "id": "en-au-legal-terms-of-use",
@@ -82,7 +82,6 @@
     ],
     "reasons": [
       "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://www.microsoft.com/en-au/servicesagreement'",
-      "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://www.microsoft.com/en-au/microsoft-copilot/for-individuals/termsofuse'",
       "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://www.microsoft.com/en-au/legal/terms-of-use'"
     ]
   }
